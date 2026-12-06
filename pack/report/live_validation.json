@@ -182,8 +182,8 @@
   "live_top": "low_water",
   "live_alarm_s": null,
   "live_action": "none",
-  "photo_fault": "low_water",
-  "photo_tier": "warn",
+  "photo_fault": "normal",
+  "photo_tier": "watch",
   "photo_alarm_s": null,
   "photo_action": "none",
   "notes": [

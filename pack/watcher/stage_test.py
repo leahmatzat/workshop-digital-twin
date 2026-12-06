@@ -40,10 +40,12 @@ def main():
          {"type": "img", "src": "img/plates_test.jpg", "caption": "End photos of the test runs (deep-well plate left, clear plate right in each tile)."},
          {"type": "table", "columns": ["Open case", "What we see", "Why the watcher stays quiet"], "rows": [
              ["test_B", "A dip in clear-plate row B at the end: z −3.1 with row noise pooled across the plate, about −6 if each row gets its own (tiny) spread, and −4 on the baseline's band. Overall colour only slightly low (z −0.8). More dye left in the trough after the first draw than normal 6-column runs (80% vs 70–76%).",
-              "With pooled noise the dip is inside what three normal runs can rule out, so it stays at Watch. The dye-left reading may just mean the trough started fuller (its start reading, 27, is above the normal 6-column runs' 19–24). If it is prefilled wells, the weakest wells are G3 (z −5.6) and B2 (z −4.1), but at about 6×6 px per well that is low certainty. Shown to the host, not alarmed."]]},
+              "With pooled noise the dip is inside what three normal runs can rule out, so it stays at Watch. The dye-left reading may just mean the trough started fuller (its start reading, 27, is above the normal 6-column runs' 19–24). If it is prefilled wells, the weakest wells are G3 (z −5.6) and B2 (z −4.1), but at about 6×6 px per well that is low certainty. Shown to the host, not alarmed.",
+             ["test_C", "The plates end with less colour than any normal run (clear plate z −2.6), and the dye well kept the least colour after the first draw apart from test_A (62% vs 70–76%). It was first called low water, which was wrong.",
+              "Low water has a fingerprint in this protocol: the second water trip (columns 5–6) runs short, so those columns come out darker than normal (train_07: late-column darkness z +1.5 and +2.7). test_C's late columns are paler instead (z −1.1 and −0.9), so it is not low water. Less colour overall without that pattern stays at Watch."]]]},
          {"type": "text", "text": "The live round runs through watcher/live_watch.py: see the Live round section below."}],
         stage=7, order=6,
-        headline="Training 38/40, no false alarms. Test calls: test_D missing tips A E H (10.9 s), test_A low dye (92 s), test_C low water (Warn), test_B quiet with one open question.",
+        headline="Training 38/40, no false alarms. Test calls: test_D missing tips A E H (10.9 s), test_A low dye (92 s), test_B and test_C quiet, each with an open question.",
         log="Test calls written: watcher_runs.csv.")
     for r in rows:
         print(r["run"], r["called"], r["detail_called"], r["tier"], r["top_P"], r["alarm_s"], r["action"])

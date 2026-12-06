@@ -22,6 +22,8 @@ HOLE_FULL, HOLE_SD = 115.0, 10.0   # tip-hole brightness with a tip, and its spr
 # checks that compare absolute amounts of colour with the reference runs: only valid for the same dye colour
 ABSOLUTE_COLOUR = {"dye_trough_start", "colour_deficit", "one_row", "plate_confirms"}
 COLOUR_CAP = 1.0   # prior -2 + 1 = -1 -> P 0.27, always Watch
+LATE_DARK_FULL = 1.0          # late-column darkening z at which low-water evidence counts in full
+LOW_WATER_UNCONFIRMED = 1.0   # cap on low-water evidence before the late columns can be checked (Watch)
 DEFICIT_FEATURES = {"03_dilution": ["D1_total"], "04_copy": ["D3_total", "D1_total"],
                     "05_end": ["D3_total", "D1_total", "D3_cols[3]"]}
 
@@ -156,8 +158,22 @@ class Watcher:
                 idx = np.argsort(gz.ravel())[:2]
                 self.detail["prefilled_wells"] = " ".join(f"{ROWS[i // 6]}{i % 6 + 1}" for i in sorted(idx))
         if s < -1.0:
-            # less colour everywhere, with tips and dye already checked: the twin's low-water fingerprint
-            self.add("low_water", "colour_deficit", ev(-s, 1.0, slope=2.0), text + ": the whole plate is short of colour; tips and dye supply checked out, so most likely too little water", t)
+            # Less colour overall is not enough: too little water in the trough starves the second water
+            # trip (columns 5-6), so those columns end up MORE concentrated (darker) than normal. A plate
+            # that is short of colour with normal or paler late columns is something else.
+            if ck == "03_dilution":
+                # the clear plate isn't filled yet, so the fingerprint can't be checked: hint only
+                self.add("low_water", "colour_deficit", ev(-s, 1.0, slope=2.0, hi=LOW_WATER_UNCONFIRMED),
+                         text + ": plate short of colour; low water not confirmed until the late columns can be checked", t)
+            else:
+                late = float(np.mean([self.z(ck, f"D3_dark_cols[{i}]") or 0 for i in (5, 6)]))
+                k = float(np.clip(late / LATE_DARK_FULL, 0, 1))
+                if k > 0:
+                    self.add("low_water", "colour_deficit", k * ev(-s, 1.0, slope=2.0),
+                             text + f"; late columns 5-6 darker than normal (z {late:+.1f}), the sign of too little water for the second water trip", t)
+                else:
+                    self.log.append((t, "low_water", "colour_deficit", 0.0,
+                                     text + f"; but late columns 5-6 are not darker (z {late:+.1f}), so this is not the low-water pattern"))
 
     # ---- replay ----
     def feed(self, e):

@@ -1333,11 +1333,11 @@
         ],
         [
          186.559,
-         0.37
+         0.269
         ],
         [
          289.158,
-         0.37
+         0.269
         ],
         [
          321.455,
@@ -1459,15 +1459,15 @@
       [
        "test_C",
        {
-        "v": "low water",
-        "tone": "bad"
+        "v": "normal",
+        "tone": "muted"
        },
        "",
        {
-        "v": "warn",
-        "tone": "warn"
+        "v": "watch",
+        "tone": "muted"
        },
-       "0.77",
+       "0.12 (highest fault)",
        "",
        "none",
        "other \u00b7 pause"
@@ -1554,7 +1554,7 @@
        ]
       },
       {
-       "name": "test_C \u2192 P(low water)",
+       "name": "test_C \u2192 P(tip miss)",
        "points": [
         [
          9.464,
@@ -1574,11 +1574,11 @@
         ],
         [
          285.147,
-         0.312
+         0.119
         ],
         [
          316.941,
-         0.767
+         0.119
         ]
        ]
       },
@@ -1619,7 +1619,7 @@
      "items": [
       "test_A: dye left in the trough after the first draw: 3% (z -9.3) (t 92 s, +4.5 for low dye); D3 plate at 05_end: colour deficit z -2.8; rows below normal B D G (worst z -5.3) (consistent with the fault already found) (t 319 s, +3.0 for low dye)",
       "test_B: no check moved off normal",
-      "test_C: D3 plate at 05_end: colour deficit z -2.6; rows below normal C D (worst z -4.8): the whole plate is short of colour; tips and dye supply checked out, so most likely too little water (t 317 s, +3.2 for low water)",
+      "test_C: no check moved off normal",
       "test_D: 3 of 8 tips missing in the tip column (rows A E H) (t 11 s, +5.1 for missing tips); D3 plate at 05_end: colour deficit z -3.1; rows below normal A E F (worst z -4.9) (consistent with the fault already found) (t 320 s, +3.0 for missing tips)"
      ]
     },
@@ -1639,7 +1639,12 @@
       [
        "test_B",
        "A dip in clear-plate row B at the end: z \u22123.1 with row noise pooled across the plate, about \u22126 if each row gets its own (tiny) spread, and \u22124 on the baseline's band. Overall colour only slightly low (z \u22120.8). More dye left in the trough after the first draw than normal 6-column runs (80% vs 70\u201376%).",
-       "With pooled noise the dip is inside what three normal runs can rule out, so it stays at Watch. The dye-left reading may just mean the trough started fuller (its start reading, 27, is above the normal 6-column runs' 19\u201324). If it is prefilled wells, the weakest wells are G3 (z \u22125.6) and B2 (z \u22124.1), but at about 6\u00d76 px per well that is low certainty. Shown to the host, not alarmed."
+       "With pooled noise the dip is inside what three normal runs can rule out, so it stays at Watch. The dye-left reading may just mean the trough started fuller (its start reading, 27, is above the normal 6-column runs' 19\u201324). If it is prefilled wells, the weakest wells are G3 (z \u22125.6) and B2 (z \u22124.1), but at about 6\u00d76 px per well that is low certainty. Shown to the host, not alarmed.",
+       [
+        "test_C",
+        "The plates end with less colour than any normal run (clear plate z \u22122.6), and the dye well kept the least colour after the first draw apart from test_A (62% vs 70\u201376%). It was first called low water, which was wrong.",
+        "Low water has a fingerprint in this protocol: the second water trip (columns 5\u20136) runs short, so those columns come out darker than normal (train_07: late-column darkness z +1.5 and +2.7). test_C's late columns are paler instead (z \u22121.1 and \u22120.9), so it is not low water. Less colour overall without that pattern stays at Watch."
+       ]
       ]
      ]
     },
@@ -1856,14 +1861,14 @@
         "tone": "muted"
        },
        {
-        "v": "low water \u00b7 warn",
-        "tone": "warn"
+        "v": "normal",
+        "tone": "muted"
        },
        {
         "v": "normal (watch: low water 0.27)",
         "tone": "muted"
        },
-       "low water \u00b7 warn"
+       "normal"
       ],
       [
        "test_D",
@@ -1889,7 +1894,7 @@
      "type": "list",
      "items": [
       "No false alarms in any mode. Tip miss, missing tips (with the right rows) and low dye alarm exactly as in training. Tip faults alarm 2\u20133 s earlier, because the stream shows the deck just before the start photo is taken.",
-      "Low water depends on the robot's photos. The stream is too coarse for colour amounts: one normal run reads +13.7 z at the copy step, and the stream drops out before the end photo in 3 of 11 runs. So stream-only colour-amount evidence is capped at Watch. With the photos (fetched over the HTTP API) the live path matches training: train_07 and test_C at Warn.",
+      "Low water depends on the robot's photos. The stream is too coarse for colour amounts: one normal run reads +13.7 z at the copy step, and the stream drops out before the end photo in 3 of 11 runs. So stream-only colour-amount evidence is capped at Watch. With the photos (fetched over the HTTP API) the live path matches training: train_07 at Warn, test_C quiet.",
       "Blue dye: the dye's colour is learned from the dye well at the start, and the low-dye check is a ratio within the run, so it works for any colour. Colour-amount checks were calibrated on pink, so with blue they stay at Watch until a normal blue run is added to the reference. Tested by replaying runs flagged as a different colour: tip and dye alarms unchanged, low water capped at Watch.",
       "When the arm or a hand covers the deck, or the stream drops out, the check is skipped and the reason is shown to the host. It is never counted as a fault.",
       "Actions are dry-run by default. With --allow-actions the host is asked before each pause; only pause is ever sent to the robot. Retry, skip and call-human are shown to the host as the recommendation."
@@ -1925,6 +1930,38 @@
   }
  },
  "log": [
+  {
+   "t": "05 Dec 17:04",
+   "msg": "Live round adapters built and validated on all recorded runs."
+  },
+  {
+   "t": "05 Dec 17:04",
+   "msg": "Test calls written: watcher_runs.csv."
+  },
+  {
+   "t": "05 Dec 17:04",
+   "msg": "Test calls written: watcher_runs.csv."
+  },
+  {
+   "t": "05 Dec 17:04",
+   "msg": "Training scorecard: 38/40, no false alarms on normal runs."
+  },
+  {
+   "t": "05 Dec 17:04",
+   "msg": "Watcher built: evidence families, three tiers, time-aware actions."
+  },
+  {
+   "t": "05 Dec 17:04",
+   "msg": "Separation report: plates/tips separate at pre-flight, low water only weakly at the end."
+  },
+  {
+   "t": "05 Dec 17:04",
+   "msg": "Twin reference built: leave-one-out, noise floors and exposure correction."
+  },
+  {
+   "t": "05 Dec 17:04",
+   "msg": "Camera regions mapped from the data; robot camera confirmed fixed across runs."
+  },
   {
    "t": "05 Dec 16:33",
    "msg": "Live round adapters built and validated on all recorded runs."

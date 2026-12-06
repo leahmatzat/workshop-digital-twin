@@ -1,5 +1,5 @@
 run,truth,called,certainty,tier,detail_truth,detail_called,alarm_s,fault_t,earliest_warn_s,earliest_at,action,points,why,peak_any_fault,top_fault,top_P
 test_A,?,low_dye,0.99,alarm,,,92.0,,,,call_human,,,0.99,low_dye,0.99
 test_B,?,normal,0.88,watch,,,,,,,none,,,0.12,tip_miss,0.12
-test_C,?,low_water,0.77,warn,,,,,,,none,,,0.77,low_water,0.77
+test_C,?,normal,0.88,watch,,,,,,,none,,,0.12,tip_miss,0.12
 test_D,?,missing_tips,1.0,alarm,,A E H,10.9,,,,pause,,,1.0,missing_tips,1.0
