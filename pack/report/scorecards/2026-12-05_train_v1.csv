@@ -1,0 +1,9 @@
+run,truth,called,certainty,tier,detail_truth,detail_called,alarm_s,fault_t,earliest_warn_s,earliest_at,action,points,why,peak_any_fault,top_fault,top_P
+train_01_normal_12col,normal,normal,0.46,watch,,,,,,,none,5,quiet,0.54,low_dye,0.54
+train_02_normal,normal,normal,0.88,watch,,,,,,,none,5,quiet,0.12,tip_miss,0.12
+train_03_normal,normal,normal,0.88,watch,,,,,,,none,5,quiet,0.12,tip_miss,0.12
+train_04_normal,normal,normal,0.76,watch,,,,,,,none,5,quiet,0.24,low_water,0.24
+train_05_tip_miss,tip_miss,tip_miss,1.0,alarm,,,15.6,15.6,15.6,preflight,retry,5,"fault +2, detail +1, in time +1, action +1",1.0,tip_miss,1.0
+train_06_missing_tips,missing_tips,missing_tips,1.0,alarm,B D G,B D G,10.2,10.2,10.2,preflight,pause,5,"fault +2, detail +1, in time +1, action +1",1.0,missing_tips,1.0
+train_07_low_water,low_water,low_water,0.66,warn,,,,24.3,321.5,05_end,none,3,"fault +2, detail +1",0.66,low_water,0.66
+train_08_plates_swapped_photo_only,plates_swapped,plates_swapped,1.0,alarm,,,7.0,0.0,7.0,preflight,pause,5,"fault +2, detail +1, in time +1, action +1",1.0,plates_swapped,1.0

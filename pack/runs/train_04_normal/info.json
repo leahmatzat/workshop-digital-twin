@@ -1,0 +1,23 @@
+{
+ "name": "train_04_normal",
+ "columns": 6,
+ "tip_column_used": 6,
+ "run_status": "succeeded",
+ "time_zero": "every t_s in this folder is seconds after the run was started (play)",
+ "iphone_video_starts_at_s": -2.0,
+ "robot_video_parts": [
+  {
+   "file": "video_robot_1.mp4",
+   "starts_at_s": 4.1
+  },
+  {
+   "file": "video_robot_2.mp4",
+   "starts_at_s": 81.43
+  }
+ ],
+ "label": {
+  "fault": "normal",
+  "detail": "",
+  "note": ""
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "name": "train_06_missing_tips",
+ "columns": 6,
+ "tip_column_used": 8,
+ "run_status": "succeeded",
+ "time_zero": "every t_s in this folder is seconds after the run was started (play)",
+ "iphone_video_starts_at_s": -2.3,
+ "robot_video_parts": [
+  {
+   "file": "video_robot_1.mp4",
+   "starts_at_s": 4.26
+  },
+  {
+   "file": "video_robot_2.mp4",
+   "starts_at_s": 291.35
+  },
+  {
+   "file": "video_robot_3.mp4",
+   "starts_at_s": 323.57
+  }
+ ],
+ "label": {
+  "fault": "missing_tips",
+  "detail": "B D G",
+  "note": "3 of the 8 tips pulled by hand before the run; the robot's tip sensor still said True"
+ }
+}

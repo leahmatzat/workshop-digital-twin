@@ -1,0 +1,5 @@
+run,fault,detail,alarm_s,action
+test_A,other,,318.9,pause
+test_B,other,,320.8,pause
+test_C,other,,317.0,pause
+test_D,other,,320.4,pause

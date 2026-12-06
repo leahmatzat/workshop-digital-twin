@@ -1,0 +1,32 @@
+Dec 03 07:14:47.439481 c73822 opentrons-api[915]: Setting status bar state to StatusBarState.IDLE
+Dec 03 07:14:47.573362 c73822 opentrons-api[915]: Opentrons Live Stream cannot sample the camera. No video device found with device path: "/dev/ot_system_camera"
+Dec 03 07:14:47.683647 c73822 opentrons-api[915]: Setting status bar state to StatusBarState.IDLE
+Dec 03 07:14:47.743377 c73822 opentrons-api[915]: Restarted opentrons-live-stream service.
+Dec 03 07:14:52.403672 c73822 opentrons-api[915]: Setting status bar state to StatusBarState.RUNNING
+Dec 03 07:14:52.711799 c73822 opentrons-api[915]: Homing None
+Dec 03 07:14:52.717795 c73822 opentrons-api[915]: home was called with None generating sequence [<Axis.Z_R: 3>, <Axis.Z_L: 2>, <Axis.Z_G: 4>, <Axis.X: 0>, <Axis.Y: 1>, <Axis.P_L: 5>, <Axis.G: 8>]
+Dec 03 07:14:55.007477 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 30.0 actual speed 0.0
+Dec 03 07:14:58.240066 c73822 opentrons-api[915]: Homing gripper jaw.
+Dec 03 07:15:00.219643 c73822 opentrons-api[915]: Gripper max jaw offset is now 1.936 from input position 16.968
+Dec 03 07:15:00.383119 c73822 opentrons-api[915]: Loading PipetteNameType.P1000_MULTI_FLEX on left mount
+Dec 03 07:15:00.426444 c73822 opentrons-api[915]: command.DELAY: minutes: 0.0, seconds: 0.5
+Dec 03 07:15:00.956087 c73822 opentrons-api[915]: command.DELAY: minutes: 0.0, seconds: 0.5
+Dec 03 07:15:01.505948 c73822 opentrons-api[915]: command.DELAY: minutes: 0.0, seconds: 0.5
+Dec 03 07:15:02.050506 c73822 opentrons-api[915]: command.DELAY: minutes: 0.0, seconds: 0.5
+Dec 03 07:15:02.603672 c73822 opentrons-api[915]: command.DELAY: minutes: 0.0, seconds: 0.5
+Dec 03 07:15:03.150785 c73822 opentrons-api[915]: command.DELAY: minutes: 0.0, seconds: 0.5
+Dec 03 07:15:03.719036 c73822 opentrons-api[915]: command.COMMENT: 
+Dec 03 07:15:03.719719 c73822 opentrons-api[915]: command.CAPTURE_IMAGE: resolution: None, zoom: None, contrast: None, brightness: None, saturation: None
+Dec 03 07:15:04.277289 c73822 opentrons-api[915]: Stopped the opentrons-live-stream service.
+Dec 03 07:15:05.993907 c73822 opentrons-api[915]: Successfully captured an image with camera.
+Dec 03 07:15:06.267038 c73822 opentrons-api[915]: Restarted opentrons-live-stream service.
+Dec 03 07:15:06.395986 c73822 opentrons-api[915]: command.PICK_UP_TIP: instrument: Flex 8-Channel 1000 µL on left mount, location: A1 of Tips C1 on slot C1
+Dec 03 07:15:09.279203 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 35.8565625, <Axis.Y: 1>: 256.5440625, <Axis.Z_L: 2>: 253.47499999999997}) becomes machine {<Axis.Z_L: 2>: 2.842170943040401e-14, <Axis.X: 0>: 441.57321753125, <Axis.Y: 1>: 237.2851775625}
+Dec 03 07:15:09.279592 c73822 opentrons-api[915]: speed 400.0 decreased by 0.9933308776868104 because X speed limit is 350.0
+Dec 03 07:15:09.279922 c73822 opentrons-api[915]: speed 400.0 decreased by 0.9933308776868104 because X speed limit is 350.0
+Dec 03 07:15:11.099315 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 35.8565625, <Axis.Y: 1>: 256.5440625, <Axis.Z_L: 2>: 102.19574999999998}) becomes machine {<Axis.Z_L: 2>: 151.27925000000002, <Axis.X: 0>: 441.57321753125, <Axis.Y: 1>: 237.2851775625}
+Dec 03 07:15:11.099749 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:15:11.100137 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:15:13.364218 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 35.87581831616698, <Axis.Y: 1>: 256.5602436061922, <Axis.Z_L: 2>: 89.202}) becomes machine {<Axis.Z_L: 2>: 164.273, <Axis.X: 0>: 441.554, <Axis.Y: 1>: 237.269}
+Dec 03 07:15:14.898503 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 35.87581831616698, <Axis.Y: 1>: 256.5602436061922, <Axis.Z_L: 2>: 102.202}) becomes machine {<Axis.Z_L: 2>: 151.273, <Axis.X: 0>: 441.554, <Axis.Y: 1>: 237.269}
+Dec 03 07:15:16.543842 c73822 opentrons-api[915]: Setting status bar state to StatusBarState.ERROR_RECOVERY

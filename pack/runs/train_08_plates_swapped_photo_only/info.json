@@ -1,0 +1,8 @@
+{
+ "name": "train_08_plates_swapped_photo_only",
+ "label": {
+  "fault": "plates_swapped",
+  "detail": "deep-well plate and clear plate swapped (D1 <-> D3)",
+  "note": "deck photos only; the run was NOT started. A twin should refuse to start on this deck."
+ }
+}

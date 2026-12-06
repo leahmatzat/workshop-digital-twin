@@ -1,0 +1,875 @@
+Dec 03 07:56:41.167495 c73822 opentrons-api[915]: Setting status bar state to StatusBarState.IDLE
+Dec 03 07:56:41.313045 c73822 opentrons-api[915]: Opentrons Live Stream cannot sample the camera. No video device found with device path: "/dev/ot_system_camera"
+Dec 03 07:56:41.422948 c73822 opentrons-api[915]: Setting status bar state to StatusBarState.IDLE
+Dec 03 07:56:41.481245 c73822 opentrons-api[915]: Restarted opentrons-live-stream service.
+Dec 03 07:56:44.949183 c73822 opentrons-api[915]: Setting status bar state to StatusBarState.RUNNING
+Dec 03 07:56:45.006855 c73822 opentrons-api[915]: Homing None
+Dec 03 07:56:45.007187 c73822 opentrons-api[915]: home was called with None generating sequence [<Axis.Z_R: 3>, <Axis.Z_L: 2>, <Axis.Z_G: 4>, <Axis.X: 0>, <Axis.Y: 1>, <Axis.P_L: 5>, <Axis.G: 8>]
+Dec 03 07:56:48.235669 c73822 opentrons-api[915]: Homing gripper jaw.
+Dec 03 07:56:48.342283 c73822 opentrons-api[915]: Gripper max jaw offset is now 1.936 from input position 16.968
+Dec 03 07:56:48.990001 c73822 opentrons-api[915]: Loading PipetteNameType.P1000_MULTI_FLEX on left mount
+Dec 03 07:56:49.085971 c73822 opentrons-api[915]: command.DELAY: minutes: 0.0, seconds: 0.5
+Dec 03 07:56:49.625205 c73822 opentrons-api[915]: command.DELAY: minutes: 0.0, seconds: 0.5
+Dec 03 07:56:50.182753 c73822 opentrons-api[915]: command.DELAY: minutes: 0.0, seconds: 0.5
+Dec 03 07:56:50.762536 c73822 opentrons-api[915]: command.DELAY: minutes: 0.0, seconds: 0.5
+Dec 03 07:56:51.311039 c73822 opentrons-api[915]: command.DELAY: minutes: 0.0, seconds: 0.5
+Dec 03 07:56:51.839050 c73822 opentrons-api[915]: command.DELAY: minutes: 0.0, seconds: 0.5
+Dec 03 07:56:52.348120 c73822 opentrons-api[915]: command.COMMENT: 
+Dec 03 07:56:52.355946 c73822 opentrons-api[915]: command.CAPTURE_IMAGE: resolution: None, zoom: None, contrast: None, brightness: None, saturation: None
+Dec 03 07:56:52.977025 c73822 opentrons-api[915]: Stopped the opentrons-live-stream service.
+Dec 03 07:56:54.793060 c73822 opentrons-api[915]: Successfully captured an image with camera.
+Dec 03 07:56:55.021178 c73822 opentrons-api[915]: Restarted opentrons-live-stream service.
+Dec 03 07:56:55.189851 c73822 opentrons-api[915]: command.PICK_UP_TIP: instrument: Flex 8-Channel 1000 µL on left mount, location: A5 of Tips C1 on slot C1
+Dec 03 07:56:58.019146 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.8565625, <Axis.Y: 1>: 256.5440625, <Axis.Z_L: 2>: 253.47499999999997}) becomes machine {<Axis.Z_L: 2>: 2.842170943040401e-14, <Axis.X: 0>: 405.62361753125, <Axis.Y: 1>: 237.2887775625}
+Dec 03 07:56:59.767078 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.8565625, <Axis.Y: 1>: 256.5440625, <Axis.Z_L: 2>: 102.19574999999998}) becomes machine {<Axis.Z_L: 2>: 151.27925000000002, <Axis.X: 0>: 405.62361753125, <Axis.Y: 1>: 237.2887775625}
+Dec 03 07:56:59.767760 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:56:59.768300 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:02.010706 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.87121018429173, <Axis.Y: 1>: 256.5578429053089, <Axis.Z_L: 2>: 89.202}) becomes machine {<Axis.Z_L: 2>: 164.273, <Axis.X: 0>: 405.609, <Axis.Y: 1>: 237.27500000000003}
+Dec 03 07:57:03.515655 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.87121018429173, <Axis.Y: 1>: 256.5578429053089, <Axis.Z_L: 2>: 103.701}) becomes machine {<Axis.Z_L: 2>: 149.774, <Axis.X: 0>: 405.609, <Axis.Y: 1>: 237.27500000000003}
+Dec 03 07:57:04.846809 c73822 opentrons-api[915]: Updating tip rack diameter on pipette mount: LEFT, tip diameter: 5.47 mm
+Dec 03 07:57:04.847425 c73822 opentrons-api[915]: Updating working volume on pipette mount:LEFT, tip volume: 1000 ul
+Dec 03 07:57:04.877727 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.87121018429173, <Axis.Y: 1>: 256.5578429053089, <Axis.Z_L: 2>: 103.702, <Axis.P_L: 5>: 71.6}) becomes machine {<Axis.P_L: 5>: 71.6, <Axis.Z_L: 2>: 149.773, <Axis.X: 0>: 405.609, <Axis.Y: 1>: 237.27500000000003}
+Dec 03 07:57:06.565989 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.87121018429173, <Axis.Y: 1>: 256.5578429053089, <Axis.Z_L: 2>: 103.702, <Axis.P_L: 5>: 71.5}) becomes machine {<Axis.P_L: 5>: 71.5, <Axis.Z_L: 2>: 149.773, <Axis.X: 0>: 405.609, <Axis.Y: 1>: 237.27500000000003}
+Dec 03 07:57:06.566457 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:57:06.566895 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 10.478549517943783 actual speed 0.0
+Dec 03 07:57:06.799134 c73822 opentrons-api[915]: command.ASPIRATE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 620, location: Location(point=Point(x=187.38, y=42.74, z=6.55), labware=A2 of Dye and water on slot D2, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:57:06.846267 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.87121018429173, <Axis.Y: 1>: 256.5578429053089, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 405.609, <Axis.Y: 1>: 237.27500000000003}
+Dec 03 07:57:06.846660 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:06.846977 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:08.467628 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 208.8565625, <Axis.Y: 1>: 149.4040625, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 268.74041953125, <Axis.Y: 1>: 344.4317635625}
+Dec 03 07:57:09.413614 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 208.8565625, <Axis.Y: 1>: 149.4040625, <Axis.Z_L: 2>: 95.67575}) becomes machine {<Axis.Z_L: 2>: 157.79925, <Axis.X: 0>: 268.74041953125, <Axis.Y: 1>: 344.4317635625}
+Dec 03 07:57:09.414080 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:09.414553 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:11.172635 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 208.86399857738613, <Axis.Y: 1>: 149.41282768262602, <Axis.Z_L: 2>: 95.68, <Axis.P_L: 5>: 31.333113}) becomes machine {<Axis.P_L: 5>: 31.333113, <Axis.Z_L: 2>: 157.795, <Axis.X: 0>: 268.73300000000006, <Axis.Y: 1>: 344.423}
+Dec 03 07:57:11.177273 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 46.351442 actual speed 0.0
+Dec 03 07:57:12.334660 c73822 opentrons-api[915]: command.DISPENSE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 200, location: Location(point=Point(x=23.3, y=74.15, z=39.0), labware=A2 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:57:12.387742 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 208.86399857738613, <Axis.Y: 1>: 149.41282768262602, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 268.73300000000006, <Axis.Y: 1>: 344.423}
+Dec 03 07:57:12.388131 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:12.388502 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:14.138570 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 44.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 432.59064453125, <Axis.Y: 1>: 344.5053465625}
+Dec 03 07:57:14.138944 c73822 opentrons-api[915]: speed 400.0 decreased by 0.75 because Y speed limit is 300.0
+Dec 03 07:57:14.139275 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 07:57:14.139602 c73822 opentrons-api[915]: speed 400.0 decreased by 0.75 because Y speed limit is 300.0
+Dec 03 07:57:14.139947 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 07:57:14.140273 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:57:15.302721 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 44.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 128.12574999999998}) becomes machine {<Axis.Z_L: 2>: 125.34925000000001, <Axis.X: 0>: 432.59064453125, <Axis.Y: 1>: 344.5053465625}
+Dec 03 07:57:15.303537 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:15.304242 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:16.898347 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 44.7902271053421, <Axis.Y: 1>: 149.3154105637669, <Axis.Z_L: 2>: 128.131, <Axis.P_L: 5>: 44.154826}) becomes machine {<Axis.P_L: 5>: 44.154826, <Axis.Z_L: 2>: 125.344, <Axis.X: 0>: 432.577, <Axis.Y: 1>: 344.504}
+Dec 03 07:57:17.353266 c73822 opentrons-api[915]: command.DISPENSE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 200, location: Location(point=Point(x=32.3, y=74.15, z=39.0), labware=A3 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:57:17.424354 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 44.7902271053421, <Axis.Y: 1>: 149.3154105637669, <Axis.Z_L: 2>: 135.12574999999998}) becomes machine {<Axis.Z_L: 2>: 118.34925000000001, <Axis.X: 0>: 432.577, <Axis.Y: 1>: 344.504}
+Dec 03 07:57:17.424722 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:17.425051 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:17.425396 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:57:17.943010 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 53.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 135.12574999999998}) becomes machine {<Axis.Z_L: 2>: 118.34925000000001, <Axis.X: 0>: 423.60324453124997, <Axis.Y: 1>: 344.5062465625}
+Dec 03 07:57:17.949344 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 07:57:17.960221 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 07:57:17.971560 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:57:18.355845 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 53.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 128.12574999999998}) becomes machine {<Axis.Z_L: 2>: 125.34925000000001, <Axis.X: 0>: 423.60324453124997, <Axis.Y: 1>: 344.5062465625}
+Dec 03 07:57:18.356298 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:18.356666 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:18.357034 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:57:18.934628 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 53.77380474294807, <Axis.Y: 1>: 149.3163090113754, <Axis.Z_L: 2>: 128.127, <Axis.P_L: 5>: 56.994537}) becomes machine {<Axis.P_L: 5>: 56.994537, <Axis.Z_L: 2>: 125.34799999999998, <Axis.X: 0>: 423.606, <Axis.Y: 1>: 344.504}
+Dec 03 07:57:19.638188 c73822 opentrons-api[915]: command.DISPENSE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 200, location: Location(point=Point(x=41.3, y=74.15, z=39.0), labware=A4 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:57:19.674940 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 53.77380474294807, <Axis.Y: 1>: 149.3163090113754, <Axis.Z_L: 2>: 135.12574999999998}) becomes machine {<Axis.Z_L: 2>: 118.34925000000001, <Axis.X: 0>: 423.606, <Axis.Y: 1>: 344.504}
+Dec 03 07:57:19.675357 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:19.675691 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:19.676015 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:57:20.139927 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 62.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 135.12574999999998}) becomes machine {<Axis.Z_L: 2>: 118.34925000000001, <Axis.X: 0>: 414.61584453125, <Axis.Y: 1>: 344.5071465625}
+Dec 03 07:57:20.140254 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 07:57:20.140535 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 07:57:20.140828 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:57:20.430202 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 62.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 128.12574999999998}) becomes machine {<Axis.Z_L: 2>: 125.34925000000001, <Axis.X: 0>: 414.61584453125, <Axis.Y: 1>: 344.5071465625}
+Dec 03 07:57:20.430796 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:20.431294 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:20.431809 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:57:20.944839 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 62.775407617147145, <Axis.Y: 1>: 149.31720926168788, <Axis.Z_L: 2>: 128.127, <Axis.P_L: 5>: 69.966175}) becomes machine {<Axis.P_L: 5>: 69.966175, <Axis.Z_L: 2>: 125.34799999999998, <Axis.X: 0>: 414.617, <Axis.Y: 1>: 344.504}
+Dec 03 07:57:21.459053 c73822 opentrons-api[915]: command.BLOW_OUT: instrument: Flex 8-Channel 1000 µL on left mount, location: Location(point=Point(x=187.38, y=42.74, z=29.400000000000002), labware=A2 of Dye and water on slot D2, meniscus_tracking=None)
+Dec 03 07:57:21.540814 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 62.775407617147145, <Axis.Y: 1>: 149.31720926168788, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 414.617, <Axis.Y: 1>: 344.504}
+Dec 03 07:57:21.541421 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:21.542117 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:23.132869 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 208.8565625, <Axis.Y: 1>: 149.4040625, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 268.74041953125, <Axis.Y: 1>: 344.4317635625}
+Dec 03 07:57:23.133547 c73822 opentrons-api[915]: speed 400.0 decreased by 0.75 because Y speed limit is 300.0
+Dec 03 07:57:23.134346 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 07:57:23.135076 c73822 opentrons-api[915]: speed 400.0 decreased by 0.75 because Y speed limit is 300.0
+Dec 03 07:57:23.135753 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 07:57:23.136339 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:57:23.142843 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:57:24.195931 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 208.8565625, <Axis.Y: 1>: 149.4040625, <Axis.Z_L: 2>: 118.52574999999999}) becomes machine {<Axis.Z_L: 2>: 134.94925, <Axis.X: 0>: 268.74041953125, <Axis.Y: 1>: 344.4317635625}
+Dec 03 07:57:24.196305 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:24.196637 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:25.826642 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 208.8700027832747, <Axis.Y: 1>: 149.40682768304666, <Axis.Z_L: 2>: 118.531, <Axis.P_L: 5>: 76.5}) becomes machine {<Axis.P_L: 5>: 76.5, <Axis.Z_L: 2>: 134.944, <Axis.X: 0>: 268.727, <Axis.Y: 1>: 344.429}
+Dec 03 07:57:26.185348 c73822 opentrons-api[915]: command.ASPIRATE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 420, location: Location(point=Point(x=187.38, y=42.74, z=6.55), labware=A2 of Dye and water on slot D2, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:57:26.215818 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 208.8565625, <Axis.Y: 1>: 149.4040625, <Axis.Z_L: 2>: 120.52574999999999}) becomes machine {<Axis.Z_L: 2>: 132.94925, <Axis.X: 0>: 268.74041953125, <Axis.Y: 1>: 344.4317635625}
+Dec 03 07:57:26.216289 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:26.216821 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:26.217711 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:57:26.495374 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 208.8700027832747, <Axis.Y: 1>: 149.40682768304666, <Axis.Z_L: 2>: 120.525, <Axis.P_L: 5>: 71.5}) becomes machine {<Axis.P_L: 5>: 71.5, <Axis.Z_L: 2>: 132.95, <Axis.X: 0>: 268.727, <Axis.Y: 1>: 344.429}
+Dec 03 07:57:26.495833 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:57:26.500352 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 24.49489742783178 actual speed 0.0
+Dec 03 07:57:26.973217 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 208.8565625, <Axis.Y: 1>: 149.4040625, <Axis.Z_L: 2>: 95.67575}) becomes machine {<Axis.Z_L: 2>: 157.79925, <Axis.X: 0>: 268.74041953125, <Axis.Y: 1>: 344.4317635625}
+Dec 03 07:57:26.973595 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:26.974078 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:26.974490 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:57:27.840696 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 208.8700027832747, <Axis.Y: 1>: 149.40682768304666, <Axis.Z_L: 2>: 95.678, <Axis.P_L: 5>: 44.154826}) becomes machine {<Axis.P_L: 5>: 44.154826, <Axis.Z_L: 2>: 157.797, <Axis.X: 0>: 268.727, <Axis.Y: 1>: 344.429}
+Dec 03 07:57:27.858209 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 46.351442 actual speed 0.0
+Dec 03 07:57:28.811603 c73822 opentrons-api[915]: command.DISPENSE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 200, location: Location(point=Point(x=50.3, y=74.15, z=39.0), labware=A5 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:57:28.852194 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 208.8700027832747, <Axis.Y: 1>: 149.40682768304666, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 268.727, <Axis.Y: 1>: 344.429}
+Dec 03 07:57:28.853000 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:28.853623 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:30.616096 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 405.62844453125, <Axis.Y: 1>: 344.5080465625}
+Dec 03 07:57:30.616593 c73822 opentrons-api[915]: speed 400.0 decreased by 0.75 because Y speed limit is 300.0
+Dec 03 07:57:30.617057 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 07:57:30.617468 c73822 opentrons-api[915]: speed 400.0 decreased by 0.75 because Y speed limit is 300.0
+Dec 03 07:57:30.618117 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 07:57:30.624783 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:57:30.625188 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:57:31.633571 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 128.12574999999998}) becomes machine {<Axis.Z_L: 2>: 125.34925000000001, <Axis.X: 0>: 405.62844453125, <Axis.Y: 1>: 344.5080465625}
+Dec 03 07:57:31.634407 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:31.635057 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:33.266371 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.78401609926777, <Axis.Y: 1>: 149.3121096125712, <Axis.Z_L: 2>: 128.131, <Axis.P_L: 5>: 56.994537}) becomes machine {<Axis.P_L: 5>: 56.994537, <Axis.Z_L: 2>: 125.344, <Axis.X: 0>: 405.621, <Axis.Y: 1>: 344.51}
+Dec 03 07:57:33.770996 c73822 opentrons-api[915]: command.DISPENSE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 200, location: Location(point=Point(x=59.3, y=74.15, z=39.0), labware=A6 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:57:33.819055 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.78401609926777, <Axis.Y: 1>: 149.3121096125712, <Axis.Z_L: 2>: 135.12574999999998}) becomes machine {<Axis.Z_L: 2>: 118.34925000000001, <Axis.X: 0>: 405.621, <Axis.Y: 1>: 344.51}
+Dec 03 07:57:33.819604 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:33.820148 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:33.820661 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:57:34.332961 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 80.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 135.12574999999998}) becomes machine {<Axis.Z_L: 2>: 118.34925000000001, <Axis.X: 0>: 396.64104453125, <Axis.Y: 1>: 344.5089465625}
+Dec 03 07:57:34.363663 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 07:57:34.364293 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 07:57:34.366874 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:57:34.810099 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 80.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 128.12574999999998}) becomes machine {<Axis.Z_L: 2>: 125.34925000000001, <Axis.X: 0>: 396.64104453125, <Axis.Y: 1>: 344.5089465625}
+Dec 03 07:57:34.810539 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:34.810926 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:34.811261 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:57:35.348409 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 80.77961056126917, <Axis.Y: 1>: 149.31300926198233, <Axis.Z_L: 2>: 128.12599999999998, <Axis.P_L: 5>: 69.966175}) becomes machine {<Axis.P_L: 5>: 69.966175, <Axis.Z_L: 2>: 125.34900000000002, <Axis.X: 0>: 396.638, <Axis.Y: 1>: 344.51}
+Dec 03 07:57:35.815009 c73822 opentrons-api[915]: command.BLOW_OUT: instrument: Flex 8-Channel 1000 µL on left mount, location: Location(point=Point(x=187.38, y=42.74, z=29.400000000000002), labware=A2 of Dye and water on slot D2, meniscus_tracking=None)
+Dec 03 07:57:35.855546 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 80.77961056126917, <Axis.Y: 1>: 149.31300926198233, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 396.638, <Axis.Y: 1>: 344.51}
+Dec 03 07:57:35.855998 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:35.856388 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:37.346428 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 208.8565625, <Axis.Y: 1>: 149.4040625, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 268.74041953125, <Axis.Y: 1>: 344.4317635625}
+Dec 03 07:57:37.347428 c73822 opentrons-api[915]: speed 400.0 decreased by 0.75 because Y speed limit is 300.0
+Dec 03 07:57:37.348012 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 07:57:37.348405 c73822 opentrons-api[915]: speed 400.0 decreased by 0.75 because Y speed limit is 300.0
+Dec 03 07:57:37.348933 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 07:57:37.349468 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:57:37.356396 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:57:38.387379 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 208.8565625, <Axis.Y: 1>: 149.4040625, <Axis.Z_L: 2>: 118.52574999999999}) becomes machine {<Axis.Z_L: 2>: 134.94925, <Axis.X: 0>: 268.74041953125, <Axis.Y: 1>: 344.4317635625}
+Dec 03 07:57:38.387852 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:38.388203 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:39.937340 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 208.86399437107698, <Axis.Y: 1>: 149.40682708214536, <Axis.Z_L: 2>: 118.531, <Axis.P_L: 5>: 76.5}) becomes machine {<Axis.P_L: 5>: 76.5, <Axis.Z_L: 2>: 134.944, <Axis.X: 0>: 268.733, <Axis.Y: 1>: 344.429}
+Dec 03 07:57:40.373620 c73822 opentrons-api[915]: Homing None
+Dec 03 07:57:40.374072 c73822 opentrons-api[915]: home was called with None generating sequence [<Axis.Z_R: 3>, <Axis.Z_L: 2>, <Axis.Z_G: 4>, <Axis.X: 0>, <Axis.Y: 1>, <Axis.P_L: 5>, <Axis.G: 8>]
+Dec 03 07:57:40.979259 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:40.979995 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:57:44.839239 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 07:57:44.839598 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 07:57:48.308655 c73822 opentrons-api[915]: speed 400.0 decreased by 0.75 because Y speed limit is 300.0
+Dec 03 07:57:48.308977 c73822 opentrons-api[915]: speed 400.0 decreased by 0.75 because Y speed limit is 300.0
+Dec 03 07:57:52.222484 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 30.0 actual speed 0.0
+Dec 03 07:57:55.619477 c73822 opentrons-api[915]: Homing gripper jaw.
+Dec 03 07:57:57.587284 c73822 opentrons-api[915]: command.CAPTURE_IMAGE: resolution: None, zoom: None, contrast: None, brightness: None, saturation: None
+Dec 03 07:57:58.396292 c73822 opentrons-api[915]: Stopped the opentrons-live-stream service.
+Dec 03 07:58:00.100635 c73822 opentrons-api[915]: Successfully captured an image with camera.
+Dec 03 07:58:00.269339 c73822 opentrons-api[915]: Restarted opentrons-live-stream service.
+Dec 03 07:58:00.388116 c73822 opentrons-api[915]: command.ASPIRATE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 400, location: Location(point=Point(x=178.38, y=42.74, z=6.55), labware=A1 of Dye and water on slot D2, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:58:03.185753 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 199.8565625, <Axis.Y: 1>: 149.4040625, <Axis.Z_L: 2>: 253.47499999999997}) becomes machine {<Axis.Z_L: 2>: 2.842170943040401e-14, <Axis.X: 0>: 277.72781953125, <Axis.Y: 1>: 344.4308635625}
+Dec 03 07:58:03.186236 c73822 opentrons-api[915]: speed 400.0 decreased by 0.9634454459188821 because Y speed limit is 300.0
+Dec 03 07:58:03.186610 c73822 opentrons-api[915]: speed 400.0 decreased by 0.9634454459188821 because Y speed limit is 300.0
+Dec 03 07:58:04.966491 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 199.8565625, <Axis.Y: 1>: 149.4040625, <Axis.Z_L: 2>: 120.52574999999999}) becomes machine {<Axis.Z_L: 2>: 132.94925, <Axis.X: 0>: 277.72781953125, <Axis.Y: 1>: 344.4308635625}
+Dec 03 07:58:04.966863 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:04.967187 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:07.105619 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 199.87442164125235, <Axis.Y: 1>: 149.42492993515762, <Axis.Z_L: 2>: 120.53199999999998, <Axis.P_L: 5>: 71.6}) becomes machine {<Axis.P_L: 5>: 71.6, <Axis.Z_L: 2>: 132.943, <Axis.X: 0>: 277.71, <Axis.Y: 1>: 344.41}
+Dec 03 07:58:08.790399 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 199.87442164125235, <Axis.Y: 1>: 149.42492993515762, <Axis.Z_L: 2>: 120.53199999999998, <Axis.P_L: 5>: 71.5}) becomes machine {<Axis.P_L: 5>: 71.5, <Axis.Z_L: 2>: 132.943, <Axis.X: 0>: 277.71, <Axis.Y: 1>: 344.41}
+Dec 03 07:58:08.790705 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:08.794051 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 10.473776778220902 actual speed 0.0
+Dec 03 07:58:09.123727 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 199.8565625, <Axis.Y: 1>: 149.4040625, <Axis.Z_L: 2>: 95.67575}) becomes machine {<Axis.Z_L: 2>: 157.79925, <Axis.X: 0>: 277.72781953125, <Axis.Y: 1>: 344.4308635625}
+Dec 03 07:58:09.124052 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:09.124394 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:09.124759 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:10.060263 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 199.87442164125235, <Axis.Y: 1>: 149.42492993515762, <Axis.Z_L: 2>: 95.678, <Axis.P_L: 5>: 45.44001}) becomes machine {<Axis.P_L: 5>: 45.44001, <Axis.Z_L: 2>: 157.797, <Axis.X: 0>: 277.71, <Axis.Y: 1>: 344.41}
+Dec 03 07:58:10.074410 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 46.351442 actual speed 0.0
+Dec 03 07:58:10.882715 c73822 opentrons-api[915]: command.DISPENSE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 400, location: Location(point=Point(x=14.3, y=74.15, z=4.95), labware=A1 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:58:10.922289 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 199.87442164125235, <Axis.Y: 1>: 149.42492993515762, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 277.71, <Axis.Y: 1>: 344.41}
+Dec 03 07:58:10.922622 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:10.922910 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:12.713375 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 35.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 441.57804453125, <Axis.Y: 1>: 344.5044465625}
+Dec 03 07:58:12.739760 c73822 opentrons-api[915]: speed 400.0 decreased by 0.75 because Y speed limit is 300.0
+Dec 03 07:58:12.740753 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 07:58:12.741535 c73822 opentrons-api[915]: speed 400.0 decreased by 0.75 because Y speed limit is 300.0
+Dec 03 07:58:12.742367 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 07:58:12.743767 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:13.770351 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 35.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 441.57804453125, <Axis.Y: 1>: 344.5044465625}
+Dec 03 07:58:13.771248 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:13.773266 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:15.536180 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 35.78762282911004, <Axis.Y: 1>: 149.31451021330423, <Axis.Z_L: 2>: 94.08099999999999, <Axis.P_L: 5>: 72.75754527162978}) becomes machine {<Axis.P_L: 5>: 72.75754527162978, <Axis.Z_L: 2>: 159.394, <Axis.X: 0>: 441.567, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:16.349744 c73822 opentrons-api[915]: command.MIX: instrument: Flex 8-Channel 1000 µL on left mount, location: Location(point=Point(x=14.3, y=74.15, z=4.95), labware=A1 of Dilution plate on slot D1, meniscus_tracking=None), volume: 150, repetitions: 2
+Dec 03 07:58:16.350137 c73822 opentrons-api[915]: command.ASPIRATE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 150, location: Location(point=Point(x=14.3, y=74.15, z=4.95), labware=A1 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:58:16.382878 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 35.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 130.12574999999998}) becomes machine {<Axis.Z_L: 2>: 123.34925000000001, <Axis.X: 0>: 441.57804453125, <Axis.Y: 1>: 344.5044465625}
+Dec 03 07:58:16.383743 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:16.384694 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:16.385358 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:17.421874 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 35.78762282911004, <Axis.Y: 1>: 149.31451021330423, <Axis.Z_L: 2>: 130.127, <Axis.P_L: 5>: 71.5}) becomes machine {<Axis.P_L: 5>: 71.5, <Axis.Z_L: 2>: 123.34799999999998, <Axis.X: 0>: 441.567, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:17.462762 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:17.463732 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 15.023315213360881 actual speed 0.0
+Dec 03 07:58:17.900798 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 35.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 441.57804453125, <Axis.Y: 1>: 344.5044465625}
+Dec 03 07:58:17.901606 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:17.912703 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:17.932818 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:19.018482 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 35.78762282911004, <Axis.Y: 1>: 149.31451021330423, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 61.480428}) becomes machine {<Axis.P_L: 5>: 61.480428, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 441.567, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:19.047791 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 46.351442 actual speed 0.0
+Dec 03 07:58:19.667906 c73822 opentrons-api[915]: command.DISPENSE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 150, location: Location(point=Point(x=14.3, y=74.15, z=4.95), labware=A1 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:58:19.685503 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 35.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 441.57804453125, <Axis.Y: 1>: 344.5044465625}
+Dec 03 07:58:19.727595 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 35.78762282911004, <Axis.Y: 1>: 149.31451021330423, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 71.5}) becomes machine {<Axis.P_L: 5>: 71.5, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 441.567, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:20.147490 c73822 opentrons-api[915]: command.ASPIRATE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 150, location: Location(point=Point(x=14.3, y=74.15, z=4.95), labware=A1 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:58:20.197945 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 35.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 441.57804453125, <Axis.Y: 1>: 344.5044465625}
+Dec 03 07:58:20.236779 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 35.78762282911004, <Axis.Y: 1>: 149.31451021330423, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 61.480428}) becomes machine {<Axis.P_L: 5>: 61.480428, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 441.567, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:20.242728 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 46.351442 actual speed 0.0
+Dec 03 07:58:20.825074 c73822 opentrons-api[915]: command.DISPENSE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 150, location: Location(point=Point(x=14.3, y=74.15, z=4.95), labware=A1 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:58:20.896167 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 35.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 441.57804453125, <Axis.Y: 1>: 344.5044465625}
+Dec 03 07:58:20.923210 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 35.78762282911004, <Axis.Y: 1>: 149.31451021330423, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 72.75754527162978}) becomes machine {<Axis.P_L: 5>: 72.75754527162978, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 441.567, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:21.451396 c73822 opentrons-api[915]: command.ASPIRATE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 200, location: Location(point=Point(x=14.3, y=74.15, z=4.95), labware=A1 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:58:21.485480 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 35.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 130.12574999999998}) becomes machine {<Axis.Z_L: 2>: 123.34925000000001, <Axis.X: 0>: 441.57804453125, <Axis.Y: 1>: 344.5044465625}
+Dec 03 07:58:21.486077 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:21.486620 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:21.487175 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:22.640446 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 35.78762282911004, <Axis.Y: 1>: 149.31451021330423, <Axis.Z_L: 2>: 130.129, <Axis.P_L: 5>: 71.5}) becomes machine {<Axis.P_L: 5>: 71.5, <Axis.Z_L: 2>: 123.346, <Axis.X: 0>: 441.567, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:22.640921 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:22.648910 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 15.023315213360881 actual speed 0.0
+Dec 03 07:58:22.996858 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 35.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 441.57804453125, <Axis.Y: 1>: 344.5044465625}
+Dec 03 07:58:22.997423 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:22.997990 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:22.998502 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:24.053394 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 35.78762282911004, <Axis.Y: 1>: 149.31451021330423, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 58.264346}) becomes machine {<Axis.P_L: 5>: 58.264346, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 441.567, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:24.105126 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 46.351442 actual speed 0.0
+Dec 03 07:58:24.722017 c73822 opentrons-api[915]: command.DISPENSE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 200, location: Location(point=Point(x=23.3, y=74.15, z=4.95), labware=A2 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:58:24.761101 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 35.78762282911004, <Axis.Y: 1>: 149.31451021330423, <Axis.Z_L: 2>: 135.12574999999998}) becomes machine {<Axis.Z_L: 2>: 118.34925000000001, <Axis.X: 0>: 441.567, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:24.761488 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:24.761925 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:24.762339 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:25.825203 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 44.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 135.12574999999998}) becomes machine {<Axis.Z_L: 2>: 118.34925000000001, <Axis.X: 0>: 432.59064453125, <Axis.Y: 1>: 344.5053465625}
+Dec 03 07:58:25.825627 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 07:58:25.826073 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 07:58:25.826481 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:26.119780 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 44.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 432.59064453125, <Axis.Y: 1>: 344.5053465625}
+Dec 03 07:58:26.120499 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:26.121131 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:26.121820 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:27.272917 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 44.777208878913754, <Axis.Y: 1>: 149.31540926181407, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 72.75754527162978}) becomes machine {<Axis.P_L: 5>: 72.75754527162978, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 432.59, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:27.907853 c73822 opentrons-api[915]: command.MIX: instrument: Flex 8-Channel 1000 µL on left mount, location: Location(point=Point(x=23.3, y=74.15, z=4.95), labware=A2 of Dilution plate on slot D1, meniscus_tracking=None), volume: 150, repetitions: 2
+Dec 03 07:58:27.908338 c73822 opentrons-api[915]: command.ASPIRATE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 150, location: Location(point=Point(x=23.3, y=74.15, z=4.95), labware=A2 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:58:27.943223 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 44.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 130.12574999999998}) becomes machine {<Axis.Z_L: 2>: 123.34925000000001, <Axis.X: 0>: 432.59064453125, <Axis.Y: 1>: 344.5053465625}
+Dec 03 07:58:27.943871 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:27.944454 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:27.945090 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:28.978094 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 44.777208878913754, <Axis.Y: 1>: 149.31540926181407, <Axis.Z_L: 2>: 130.129, <Axis.P_L: 5>: 71.5}) becomes machine {<Axis.P_L: 5>: 71.5, <Axis.Z_L: 2>: 123.346, <Axis.X: 0>: 432.59, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:28.978811 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:28.983313 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 15.023315213360881 actual speed 0.0
+Dec 03 07:58:29.263370 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 44.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 432.59064453125, <Axis.Y: 1>: 344.5053465625}
+Dec 03 07:58:29.263956 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:29.277527 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:29.278002 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:30.313780 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 44.777208878913754, <Axis.Y: 1>: 149.31540926181407, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 61.480428}) becomes machine {<Axis.P_L: 5>: 61.480428, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 432.59, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:30.317928 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 46.351442 actual speed 0.0
+Dec 03 07:58:30.715018 c73822 opentrons-api[915]: command.DISPENSE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 150, location: Location(point=Point(x=23.3, y=74.15, z=4.95), labware=A2 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:58:30.732067 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 44.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 432.59064453125, <Axis.Y: 1>: 344.5053465625}
+Dec 03 07:58:30.755022 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 44.777208878913754, <Axis.Y: 1>: 149.31540926181407, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 71.5}) becomes machine {<Axis.P_L: 5>: 71.5, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 432.59, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:31.193105 c73822 opentrons-api[915]: command.ASPIRATE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 150, location: Location(point=Point(x=23.3, y=74.15, z=4.95), labware=A2 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:58:31.215069 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 44.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 432.59064453125, <Axis.Y: 1>: 344.5053465625}
+Dec 03 07:58:31.251217 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 44.777208878913754, <Axis.Y: 1>: 149.31540926181407, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 61.480428}) becomes machine {<Axis.P_L: 5>: 61.480428, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 432.59, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:31.255351 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 46.351442 actual speed 0.0
+Dec 03 07:58:31.677756 c73822 opentrons-api[915]: command.DISPENSE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 150, location: Location(point=Point(x=23.3, y=74.15, z=4.95), labware=A2 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:58:31.708900 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 44.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 432.59064453125, <Axis.Y: 1>: 344.5053465625}
+Dec 03 07:58:31.737887 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 44.777208878913754, <Axis.Y: 1>: 149.31540926181407, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 72.75754527162978}) becomes machine {<Axis.P_L: 5>: 72.75754527162978, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 432.59, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:32.215185 c73822 opentrons-api[915]: command.BLOW_OUT: instrument: Flex 8-Channel 1000 µL on left mount, location: Location(point=Point(x=23.3, y=74.15, z=39.0), labware=A2 of Dilution plate on slot D1, meniscus_tracking=None)
+Dec 03 07:58:32.248867 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 44.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 128.12574999999998}) becomes machine {<Axis.Z_L: 2>: 125.34925000000001, <Axis.X: 0>: 432.59064453125, <Axis.Y: 1>: 344.5053465625}
+Dec 03 07:58:32.249300 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:32.249749 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:32.250228 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:33.288923 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 44.777208878913754, <Axis.Y: 1>: 149.31540926181407, <Axis.Z_L: 2>: 128.127, <Axis.P_L: 5>: 76.5}) becomes machine {<Axis.P_L: 5>: 76.5, <Axis.Z_L: 2>: 125.34799999999998, <Axis.X: 0>: 432.59, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:33.676751 c73822 opentrons-api[915]: command.COMMENT: 
+Dec 03 07:58:33.708550 c73822 opentrons-api[915]: command.ASPIRATE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 200, location: Location(point=Point(x=23.3, y=74.15, z=4.95), labware=A2 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:58:33.757834 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 44.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 130.12574999999998}) becomes machine {<Axis.Z_L: 2>: 123.34925000000001, <Axis.X: 0>: 432.59064453125, <Axis.Y: 1>: 344.5053465625}
+Dec 03 07:58:33.758314 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:33.758802 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:33.759283 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:34.086275 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 44.777208878913754, <Axis.Y: 1>: 149.31540926181407, <Axis.Z_L: 2>: 130.12599999999998, <Axis.P_L: 5>: 71.5}) becomes machine {<Axis.P_L: 5>: 71.5, <Axis.Z_L: 2>: 123.34900000000002, <Axis.X: 0>: 432.59, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:34.103721 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:34.127115 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 24.49489742783178 actual speed 0.0
+Dec 03 07:58:34.765109 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 44.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 432.59064453125, <Axis.Y: 1>: 344.5053465625}
+Dec 03 07:58:34.765467 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:34.765897 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:34.766285 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:35.858541 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 44.777208878913754, <Axis.Y: 1>: 149.31540926181407, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 58.264346}) becomes machine {<Axis.P_L: 5>: 58.264346, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 432.59, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:35.863018 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 46.351442 actual speed 0.0
+Dec 03 07:58:36.413918 c73822 opentrons-api[915]: command.DISPENSE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 200, location: Location(point=Point(x=32.3, y=74.15, z=4.95), labware=A3 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:58:36.474713 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 44.777208878913754, <Axis.Y: 1>: 149.31540926181407, <Axis.Z_L: 2>: 135.12574999999998}) becomes machine {<Axis.Z_L: 2>: 118.34925000000001, <Axis.X: 0>: 432.59, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:36.475195 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:36.475601 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:36.475960 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:37.631064 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 53.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 135.12574999999998}) becomes machine {<Axis.Z_L: 2>: 118.34925000000001, <Axis.X: 0>: 423.60324453124997, <Axis.Y: 1>: 344.5062465625}
+Dec 03 07:58:37.631916 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 07:58:37.632503 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 07:58:37.632868 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:37.921408 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 53.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 423.60324453124997, <Axis.Y: 1>: 344.5062465625}
+Dec 03 07:58:37.922243 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:37.923140 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:37.924041 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:39.101379 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 53.77981315514575, <Axis.Y: 1>: 149.31630961227674, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 72.75754527162978}) becomes machine {<Axis.P_L: 5>: 72.75754527162978, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 423.6, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:39.767199 c73822 opentrons-api[915]: command.MIX: instrument: Flex 8-Channel 1000 µL on left mount, location: Location(point=Point(x=32.3, y=74.15, z=4.95), labware=A3 of Dilution plate on slot D1, meniscus_tracking=None), volume: 150, repetitions: 2
+Dec 03 07:58:39.767927 c73822 opentrons-api[915]: command.ASPIRATE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 150, location: Location(point=Point(x=32.3, y=74.15, z=4.95), labware=A3 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:58:39.809089 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 53.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 130.12574999999998}) becomes machine {<Axis.Z_L: 2>: 123.34925000000001, <Axis.X: 0>: 423.60324453124997, <Axis.Y: 1>: 344.5062465625}
+Dec 03 07:58:39.810144 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:39.811023 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:39.811951 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:40.893331 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 53.77981315514575, <Axis.Y: 1>: 149.31630961227674, <Axis.Z_L: 2>: 130.129, <Axis.P_L: 5>: 71.5}) becomes machine {<Axis.P_L: 5>: 71.5, <Axis.Z_L: 2>: 123.346, <Axis.X: 0>: 423.6, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:40.893776 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:40.898446 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 15.023315213360881 actual speed 0.0
+Dec 03 07:58:41.191871 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 53.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 423.60324453124997, <Axis.Y: 1>: 344.5062465625}
+Dec 03 07:58:41.192295 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:41.192617 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:41.192925 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:42.213195 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 53.77981315514575, <Axis.Y: 1>: 149.31630961227674, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 61.480428}) becomes machine {<Axis.P_L: 5>: 61.480428, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 423.6, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:42.218886 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 46.351442 actual speed 0.0
+Dec 03 07:58:42.705577 c73822 opentrons-api[915]: command.DISPENSE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 150, location: Location(point=Point(x=32.3, y=74.15, z=4.95), labware=A3 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:58:42.780363 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 53.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 423.60324453124997, <Axis.Y: 1>: 344.5062465625}
+Dec 03 07:58:42.838760 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 53.77981315514575, <Axis.Y: 1>: 149.31630961227674, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 71.5}) becomes machine {<Axis.P_L: 5>: 71.5, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 423.6, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:43.469153 c73822 opentrons-api[915]: command.ASPIRATE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 150, location: Location(point=Point(x=32.3, y=74.15, z=4.95), labware=A3 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:58:43.510492 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 53.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 423.60324453124997, <Axis.Y: 1>: 344.5062465625}
+Dec 03 07:58:43.589784 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 53.77981315514575, <Axis.Y: 1>: 149.31630961227674, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 61.480428}) becomes machine {<Axis.P_L: 5>: 61.480428, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 423.6, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:43.590391 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 46.351442 actual speed 0.0
+Dec 03 07:58:44.102134 c73822 opentrons-api[915]: command.DISPENSE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 150, location: Location(point=Point(x=32.3, y=74.15, z=4.95), labware=A3 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:58:44.123209 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 53.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 423.60324453124997, <Axis.Y: 1>: 344.5062465625}
+Dec 03 07:58:44.168237 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 53.77981315514575, <Axis.Y: 1>: 149.31630961227674, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 72.75754527162978}) becomes machine {<Axis.P_L: 5>: 72.75754527162978, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 423.6, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:44.594094 c73822 opentrons-api[915]: command.BLOW_OUT: instrument: Flex 8-Channel 1000 µL on left mount, location: Location(point=Point(x=32.3, y=74.15, z=39.0), labware=A3 of Dilution plate on slot D1, meniscus_tracking=None)
+Dec 03 07:58:44.620019 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 53.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 128.12574999999998}) becomes machine {<Axis.Z_L: 2>: 125.34925000000001, <Axis.X: 0>: 423.60324453124997, <Axis.Y: 1>: 344.5062465625}
+Dec 03 07:58:44.620467 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:44.620837 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:44.621194 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:45.636821 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 53.77981315514575, <Axis.Y: 1>: 149.31630961227674, <Axis.Z_L: 2>: 128.127, <Axis.P_L: 5>: 76.5}) becomes machine {<Axis.P_L: 5>: 76.5, <Axis.Z_L: 2>: 125.34799999999998, <Axis.X: 0>: 423.6, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:46.057851 c73822 opentrons-api[915]: command.COMMENT: 
+Dec 03 07:58:46.089090 c73822 opentrons-api[915]: command.ASPIRATE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 200, location: Location(point=Point(x=32.3, y=74.15, z=4.95), labware=A3 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:58:46.138325 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 53.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 130.12574999999998}) becomes machine {<Axis.Z_L: 2>: 123.34925000000001, <Axis.X: 0>: 423.60324453124997, <Axis.Y: 1>: 344.5062465625}
+Dec 03 07:58:46.138731 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:46.139091 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:46.139488 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:46.474344 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 53.77981315514575, <Axis.Y: 1>: 149.31630961227674, <Axis.Z_L: 2>: 130.12599999999998, <Axis.P_L: 5>: 71.5}) becomes machine {<Axis.P_L: 5>: 71.5, <Axis.Z_L: 2>: 123.34900000000002, <Axis.X: 0>: 423.6, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:46.474710 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:46.479809 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 24.49489742783178 actual speed 0.0
+Dec 03 07:58:46.958910 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 53.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 423.60324453124997, <Axis.Y: 1>: 344.5062465625}
+Dec 03 07:58:46.959531 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:46.976944 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:46.977386 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:48.034483 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 53.77981315514575, <Axis.Y: 1>: 149.31630961227674, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 58.264346}) becomes machine {<Axis.P_L: 5>: 58.264346, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 423.6, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:48.042685 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 46.351442 actual speed 0.0
+Dec 03 07:58:48.701298 c73822 opentrons-api[915]: command.DISPENSE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 200, location: Location(point=Point(x=41.3, y=74.15, z=4.95), labware=A4 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:58:48.754140 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 53.77981315514575, <Axis.Y: 1>: 149.31630961227674, <Axis.Z_L: 2>: 135.12574999999998}) becomes machine {<Axis.Z_L: 2>: 118.34925000000001, <Axis.X: 0>: 423.6, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:48.770897 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:48.771538 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:48.791500 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:49.970947 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 62.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 135.12574999999998}) becomes machine {<Axis.Z_L: 2>: 118.34925000000001, <Axis.X: 0>: 414.61584453125, <Axis.Y: 1>: 344.5071465625}
+Dec 03 07:58:49.971547 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 07:58:49.975487 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 07:58:49.986550 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:50.317616 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 62.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 414.61584453125, <Axis.Y: 1>: 344.5071465625}
+Dec 03 07:58:50.318171 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:50.318581 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:50.318923 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:51.439739 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 62.775407617147145, <Axis.Y: 1>: 149.31720926168788, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 72.75754527162978}) becomes machine {<Axis.P_L: 5>: 72.75754527162978, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 414.617, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:52.000270 c73822 opentrons-api[915]: command.MIX: instrument: Flex 8-Channel 1000 µL on left mount, location: Location(point=Point(x=41.3, y=74.15, z=4.95), labware=A4 of Dilution plate on slot D1, meniscus_tracking=None), volume: 150, repetitions: 2
+Dec 03 07:58:52.004982 c73822 opentrons-api[915]: command.ASPIRATE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 150, location: Location(point=Point(x=41.3, y=74.15, z=4.95), labware=A4 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:58:52.050919 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 62.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 130.12574999999998}) becomes machine {<Axis.Z_L: 2>: 123.34925000000001, <Axis.X: 0>: 414.61584453125, <Axis.Y: 1>: 344.5071465625}
+Dec 03 07:58:52.051302 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:52.051638 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:52.052039 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:53.141570 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 62.775407617147145, <Axis.Y: 1>: 149.31720926168788, <Axis.Z_L: 2>: 130.129, <Axis.P_L: 5>: 71.5}) becomes machine {<Axis.P_L: 5>: 71.5, <Axis.Z_L: 2>: 123.346, <Axis.X: 0>: 414.617, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:53.141883 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:53.145736 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 15.023315213360881 actual speed 0.0
+Dec 03 07:58:53.422815 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 62.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 414.61584453125, <Axis.Y: 1>: 344.5071465625}
+Dec 03 07:58:53.423202 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:53.423527 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:53.424051 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:54.439241 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 62.775407617147145, <Axis.Y: 1>: 149.31720926168788, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 61.480428}) becomes machine {<Axis.P_L: 5>: 61.480428, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 414.617, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:54.442631 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 46.351442 actual speed 0.0
+Dec 03 07:58:54.843236 c73822 opentrons-api[915]: command.DISPENSE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 150, location: Location(point=Point(x=41.3, y=74.15, z=4.95), labware=A4 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:58:54.863304 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 62.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 414.61584453125, <Axis.Y: 1>: 344.5071465625}
+Dec 03 07:58:54.896842 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 62.775407617147145, <Axis.Y: 1>: 149.31720926168788, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 71.5}) becomes machine {<Axis.P_L: 5>: 71.5, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 414.617, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:55.546491 c73822 opentrons-api[915]: command.ASPIRATE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 150, location: Location(point=Point(x=41.3, y=74.15, z=4.95), labware=A4 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:58:55.632585 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 62.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 414.61584453125, <Axis.Y: 1>: 344.5071465625}
+Dec 03 07:58:55.689505 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 62.775407617147145, <Axis.Y: 1>: 149.31720926168788, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 61.480428}) becomes machine {<Axis.P_L: 5>: 61.480428, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 414.617, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:55.694399 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 46.351442 actual speed 0.0
+Dec 03 07:58:56.154160 c73822 opentrons-api[915]: command.DISPENSE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 150, location: Location(point=Point(x=41.3, y=74.15, z=4.95), labware=A4 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:58:56.178756 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 62.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 414.61584453125, <Axis.Y: 1>: 344.5071465625}
+Dec 03 07:58:56.233095 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 62.775407617147145, <Axis.Y: 1>: 149.31720926168788, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 72.75754527162978}) becomes machine {<Axis.P_L: 5>: 72.75754527162978, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 414.617, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:56.657704 c73822 opentrons-api[915]: command.BLOW_OUT: instrument: Flex 8-Channel 1000 µL on left mount, location: Location(point=Point(x=41.3, y=74.15, z=39.0), labware=A4 of Dilution plate on slot D1, meniscus_tracking=None)
+Dec 03 07:58:56.706990 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 62.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 128.12574999999998}) becomes machine {<Axis.Z_L: 2>: 125.34925000000001, <Axis.X: 0>: 414.61584453125, <Axis.Y: 1>: 344.5071465625}
+Dec 03 07:58:56.707624 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:56.708228 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:56.708879 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:57.693552 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 62.775407617147145, <Axis.Y: 1>: 149.31720926168788, <Axis.Z_L: 2>: 128.127, <Axis.P_L: 5>: 76.5}) becomes machine {<Axis.P_L: 5>: 76.5, <Axis.Z_L: 2>: 125.34799999999998, <Axis.X: 0>: 414.617, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:57.943917 c73822 opentrons-api[915]: command.COMMENT: 
+Dec 03 07:58:57.953122 c73822 opentrons-api[915]: command.ASPIRATE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 200, location: Location(point=Point(x=41.3, y=74.15, z=4.95), labware=A4 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:58:57.980811 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 62.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 130.12574999999998}) becomes machine {<Axis.Z_L: 2>: 123.34925000000001, <Axis.X: 0>: 414.61584453125, <Axis.Y: 1>: 344.5071465625}
+Dec 03 07:58:57.981180 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:57.981494 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:57.981918 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:58.300359 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 62.775407617147145, <Axis.Y: 1>: 149.31720926168788, <Axis.Z_L: 2>: 130.12599999999998, <Axis.P_L: 5>: 71.5}) becomes machine {<Axis.P_L: 5>: 71.5, <Axis.Z_L: 2>: 123.34900000000002, <Axis.X: 0>: 414.617, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:58.300965 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:58.307670 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 24.49489742783178 actual speed 0.0
+Dec 03 07:58:58.938978 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 62.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 414.61584453125, <Axis.Y: 1>: 344.5071465625}
+Dec 03 07:58:58.939822 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:58.960101 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:58:58.960706 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:58:59.978649 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 62.775407617147145, <Axis.Y: 1>: 149.31720926168788, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 58.264346}) becomes machine {<Axis.P_L: 5>: 58.264346, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 414.617, <Axis.Y: 1>: 344.504}
+Dec 03 07:58:59.984252 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 46.351442 actual speed 0.0
+Dec 03 07:59:00.457823 c73822 opentrons-api[915]: command.DISPENSE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 200, location: Location(point=Point(x=50.3, y=74.15, z=4.95), labware=A5 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:59:00.516335 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 62.775407617147145, <Axis.Y: 1>: 149.31720926168788, <Axis.Z_L: 2>: 135.12574999999998}) becomes machine {<Axis.Z_L: 2>: 118.34925000000001, <Axis.X: 0>: 414.617, <Axis.Y: 1>: 344.504}
+Dec 03 07:59:00.516896 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:00.517312 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:00.517799 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:59:01.609687 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 135.12574999999998}) becomes machine {<Axis.Z_L: 2>: 118.34925000000001, <Axis.X: 0>: 405.62844453125, <Axis.Y: 1>: 344.5080465625}
+Dec 03 07:59:01.610333 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 07:59:01.610979 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 07:59:01.611542 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:59:01.946224 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 405.62844453125, <Axis.Y: 1>: 344.5080465625}
+Dec 03 07:59:01.993220 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:01.994016 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:01.994654 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:59:03.141974 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.77801189337922, <Axis.Y: 1>: 149.31810961215055, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 72.75754527162978}) becomes machine {<Axis.P_L: 5>: 72.75754527162978, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 405.627, <Axis.Y: 1>: 344.504}
+Dec 03 07:59:03.687877 c73822 opentrons-api[915]: command.MIX: instrument: Flex 8-Channel 1000 µL on left mount, location: Location(point=Point(x=50.3, y=74.15, z=4.95), labware=A5 of Dilution plate on slot D1, meniscus_tracking=None), volume: 150, repetitions: 2
+Dec 03 07:59:03.688285 c73822 opentrons-api[915]: command.ASPIRATE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 150, location: Location(point=Point(x=50.3, y=74.15, z=4.95), labware=A5 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:59:03.726210 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 130.12574999999998}) becomes machine {<Axis.Z_L: 2>: 123.34925000000001, <Axis.X: 0>: 405.62844453125, <Axis.Y: 1>: 344.5080465625}
+Dec 03 07:59:03.726538 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:03.726826 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:03.727121 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:59:04.757388 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.77801189337922, <Axis.Y: 1>: 149.31810961215055, <Axis.Z_L: 2>: 130.129, <Axis.P_L: 5>: 71.5}) becomes machine {<Axis.P_L: 5>: 71.5, <Axis.Z_L: 2>: 123.346, <Axis.X: 0>: 405.627, <Axis.Y: 1>: 344.504}
+Dec 03 07:59:04.783021 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:59:04.791038 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 15.023315213360881 actual speed 0.0
+Dec 03 07:59:05.180387 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 405.62844453125, <Axis.Y: 1>: 344.5080465625}
+Dec 03 07:59:05.181223 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:05.182185 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:05.182943 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:59:06.278995 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.77801189337922, <Axis.Y: 1>: 149.31810961215055, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 61.480428}) becomes machine {<Axis.P_L: 5>: 61.480428, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 405.627, <Axis.Y: 1>: 344.504}
+Dec 03 07:59:06.283366 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 46.351442 actual speed 0.0
+Dec 03 07:59:06.707943 c73822 opentrons-api[915]: command.DISPENSE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 150, location: Location(point=Point(x=50.3, y=74.15, z=4.95), labware=A5 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:59:06.734856 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 405.62844453125, <Axis.Y: 1>: 344.5080465625}
+Dec 03 07:59:06.790941 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.77801189337922, <Axis.Y: 1>: 149.31810961215055, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 71.5}) becomes machine {<Axis.P_L: 5>: 71.5, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 405.627, <Axis.Y: 1>: 344.504}
+Dec 03 07:59:07.204767 c73822 opentrons-api[915]: command.ASPIRATE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 150, location: Location(point=Point(x=50.3, y=74.15, z=4.95), labware=A5 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:59:07.227296 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 405.62844453125, <Axis.Y: 1>: 344.5080465625}
+Dec 03 07:59:07.276460 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.77801189337922, <Axis.Y: 1>: 149.31810961215055, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 61.480428}) becomes machine {<Axis.P_L: 5>: 61.480428, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 405.627, <Axis.Y: 1>: 344.504}
+Dec 03 07:59:07.277069 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 46.351442 actual speed 0.0
+Dec 03 07:59:07.831011 c73822 opentrons-api[915]: command.DISPENSE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 150, location: Location(point=Point(x=50.3, y=74.15, z=4.95), labware=A5 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:59:07.868490 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 405.62844453125, <Axis.Y: 1>: 344.5080465625}
+Dec 03 07:59:07.920166 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.77801189337922, <Axis.Y: 1>: 149.31810961215055, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 72.75754527162978}) becomes machine {<Axis.P_L: 5>: 72.75754527162978, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 405.627, <Axis.Y: 1>: 344.504}
+Dec 03 07:59:08.397628 c73822 opentrons-api[915]: command.BLOW_OUT: instrument: Flex 8-Channel 1000 µL on left mount, location: Location(point=Point(x=50.3, y=74.15, z=39.0), labware=A5 of Dilution plate on slot D1, meniscus_tracking=None)
+Dec 03 07:59:08.436247 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 128.12574999999998}) becomes machine {<Axis.Z_L: 2>: 125.34925000000001, <Axis.X: 0>: 405.62844453125, <Axis.Y: 1>: 344.5080465625}
+Dec 03 07:59:08.436835 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:08.437445 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:08.438069 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:59:09.455241 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.77801189337922, <Axis.Y: 1>: 149.31810961215055, <Axis.Z_L: 2>: 128.127, <Axis.P_L: 5>: 76.5}) becomes machine {<Axis.P_L: 5>: 76.5, <Axis.Z_L: 2>: 125.34799999999998, <Axis.X: 0>: 405.627, <Axis.Y: 1>: 344.504}
+Dec 03 07:59:09.730475 c73822 opentrons-api[915]: command.COMMENT: 
+Dec 03 07:59:09.747186 c73822 opentrons-api[915]: command.ASPIRATE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 200, location: Location(point=Point(x=50.3, y=74.15, z=4.95), labware=A5 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:59:09.792573 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 130.12574999999998}) becomes machine {<Axis.Z_L: 2>: 123.34925000000001, <Axis.X: 0>: 405.62844453125, <Axis.Y: 1>: 344.5080465625}
+Dec 03 07:59:09.793173 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:09.818328 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:09.818759 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:59:10.129884 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.77801189337922, <Axis.Y: 1>: 149.31810961215055, <Axis.Z_L: 2>: 130.12599999999998, <Axis.P_L: 5>: 71.5}) becomes machine {<Axis.P_L: 5>: 71.5, <Axis.Z_L: 2>: 123.34900000000002, <Axis.X: 0>: 405.627, <Axis.Y: 1>: 344.504}
+Dec 03 07:59:10.130264 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:59:10.130653 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 24.49489742783178 actual speed 0.0
+Dec 03 07:59:10.696251 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 405.62844453125, <Axis.Y: 1>: 344.5080465625}
+Dec 03 07:59:10.696925 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:10.734328 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:10.744628 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:59:11.874713 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.77801189337922, <Axis.Y: 1>: 149.31810961215055, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 58.264346}) becomes machine {<Axis.P_L: 5>: 58.264346, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 405.627, <Axis.Y: 1>: 344.504}
+Dec 03 07:59:11.880300 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 46.351442 actual speed 0.0
+Dec 03 07:59:12.353276 c73822 opentrons-api[915]: command.DISPENSE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 200, location: Location(point=Point(x=59.3, y=74.15, z=4.95), labware=A6 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:59:12.380138 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.77801189337922, <Axis.Y: 1>: 149.31810961215055, <Axis.Z_L: 2>: 135.12574999999998}) becomes machine {<Axis.Z_L: 2>: 118.34925000000001, <Axis.X: 0>: 405.627, <Axis.Y: 1>: 344.504}
+Dec 03 07:59:12.380513 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:12.380842 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:12.381198 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:59:13.484615 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 80.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 135.12574999999998}) becomes machine {<Axis.Z_L: 2>: 118.34925000000001, <Axis.X: 0>: 396.64104453125, <Axis.Y: 1>: 344.5089465625}
+Dec 03 07:59:13.485088 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 07:59:13.485499 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 07:59:13.486018 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:59:13.794853 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 80.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 396.64104453125, <Axis.Y: 1>: 344.5089465625}
+Dec 03 07:59:13.795223 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:13.795551 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:13.795986 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:59:14.983558 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 80.77360635538061, <Axis.Y: 1>: 149.3190092615617, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 72.75754527162978}) becomes machine {<Axis.P_L: 5>: 72.75754527162978, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 396.644, <Axis.Y: 1>: 344.504}
+Dec 03 07:59:15.582382 c73822 opentrons-api[915]: command.MIX: instrument: Flex 8-Channel 1000 µL on left mount, location: Location(point=Point(x=59.3, y=74.15, z=4.95), labware=A6 of Dilution plate on slot D1, meniscus_tracking=None), volume: 150, repetitions: 2
+Dec 03 07:59:15.582775 c73822 opentrons-api[915]: command.ASPIRATE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 150, location: Location(point=Point(x=59.3, y=74.15, z=4.95), labware=A6 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:59:15.638704 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 80.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 130.12574999999998}) becomes machine {<Axis.Z_L: 2>: 123.34925000000001, <Axis.X: 0>: 396.64104453125, <Axis.Y: 1>: 344.5089465625}
+Dec 03 07:59:15.639284 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:15.639938 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:15.640545 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:59:16.723253 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 80.77360635538061, <Axis.Y: 1>: 149.3190092615617, <Axis.Z_L: 2>: 130.129, <Axis.P_L: 5>: 71.5}) becomes machine {<Axis.P_L: 5>: 71.5, <Axis.Z_L: 2>: 123.346, <Axis.X: 0>: 396.644, <Axis.Y: 1>: 344.504}
+Dec 03 07:59:16.775969 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:59:16.782197 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 15.023315213360881 actual speed 0.0
+Dec 03 07:59:17.192770 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 80.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 396.64104453125, <Axis.Y: 1>: 344.5089465625}
+Dec 03 07:59:17.193313 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:17.195964 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:17.196762 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:59:18.304379 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 80.77360635538061, <Axis.Y: 1>: 149.3190092615617, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 61.480428}) becomes machine {<Axis.P_L: 5>: 61.480428, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 396.644, <Axis.Y: 1>: 344.504}
+Dec 03 07:59:18.314107 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 46.351442 actual speed 0.0
+Dec 03 07:59:18.823170 c73822 opentrons-api[915]: command.DISPENSE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 150, location: Location(point=Point(x=59.3, y=74.15, z=4.95), labware=A6 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:59:18.882710 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 80.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 396.64104453125, <Axis.Y: 1>: 344.5089465625}
+Dec 03 07:59:18.933106 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 80.77360635538061, <Axis.Y: 1>: 149.3190092615617, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 71.5}) becomes machine {<Axis.P_L: 5>: 71.5, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 396.644, <Axis.Y: 1>: 344.504}
+Dec 03 07:59:19.385768 c73822 opentrons-api[915]: command.ASPIRATE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 150, location: Location(point=Point(x=59.3, y=74.15, z=4.95), labware=A6 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:59:19.409932 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 80.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 396.64104453125, <Axis.Y: 1>: 344.5089465625}
+Dec 03 07:59:19.442970 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 80.77360635538061, <Axis.Y: 1>: 149.3190092615617, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 61.480428}) becomes machine {<Axis.P_L: 5>: 61.480428, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 396.644, <Axis.Y: 1>: 344.504}
+Dec 03 07:59:19.449348 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 46.351442 actual speed 0.0
+Dec 03 07:59:19.899379 c73822 opentrons-api[915]: command.DISPENSE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 150, location: Location(point=Point(x=59.3, y=74.15, z=4.95), labware=A6 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:59:19.928187 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 80.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 396.64104453125, <Axis.Y: 1>: 344.5089465625}
+Dec 03 07:59:19.958656 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 80.77360635538061, <Axis.Y: 1>: 149.3190092615617, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 72.75754527162978}) becomes machine {<Axis.P_L: 5>: 72.75754527162978, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 396.644, <Axis.Y: 1>: 344.504}
+Dec 03 07:59:20.503919 c73822 opentrons-api[915]: command.BLOW_OUT: instrument: Flex 8-Channel 1000 µL on left mount, location: Location(point=Point(x=59.3, y=74.15, z=39.0), labware=A6 of Dilution plate on slot D1, meniscus_tracking=None)
+Dec 03 07:59:20.537570 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 80.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 128.12574999999998}) becomes machine {<Axis.Z_L: 2>: 125.34925000000001, <Axis.X: 0>: 396.64104453125, <Axis.Y: 1>: 344.5089465625}
+Dec 03 07:59:20.538408 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:20.538990 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:20.548066 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:59:21.583693 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 80.77360635538061, <Axis.Y: 1>: 149.3190092615617, <Axis.Z_L: 2>: 128.127, <Axis.P_L: 5>: 76.5}) becomes machine {<Axis.P_L: 5>: 76.5, <Axis.Z_L: 2>: 125.34799999999998, <Axis.X: 0>: 396.644, <Axis.Y: 1>: 344.504}
+Dec 03 07:59:21.863355 c73822 opentrons-api[915]: command.COMMENT: 
+Dec 03 07:59:21.884600 c73822 opentrons-api[915]: command.ASPIRATE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 200, location: Location(point=Point(x=59.3, y=74.15, z=4.95), labware=A6 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:59:21.919698 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 80.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 130.12574999999998}) becomes machine {<Axis.Z_L: 2>: 123.34925000000001, <Axis.X: 0>: 396.64104453125, <Axis.Y: 1>: 344.5089465625}
+Dec 03 07:59:21.920093 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:21.920425 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:21.920770 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:59:22.233935 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 80.77360635538061, <Axis.Y: 1>: 149.3190092615617, <Axis.Z_L: 2>: 130.12599999999998, <Axis.P_L: 5>: 71.5}) becomes machine {<Axis.P_L: 5>: 71.5, <Axis.Z_L: 2>: 123.34900000000002, <Axis.X: 0>: 396.644, <Axis.Y: 1>: 344.504}
+Dec 03 07:59:22.234515 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:59:22.242074 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 24.49489742783178 actual speed 0.0
+Dec 03 07:59:22.744707 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 80.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 396.64104453125, <Axis.Y: 1>: 344.5089465625}
+Dec 03 07:59:22.745263 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:22.745792 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:22.746294 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:59:23.792196 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 80.77360635538061, <Axis.Y: 1>: 149.3190092615617, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 58.264346}) becomes machine {<Axis.P_L: 5>: 58.264346, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 396.644, <Axis.Y: 1>: 344.504}
+Dec 03 07:59:23.799173 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 46.351442 actual speed 0.0
+Dec 03 07:59:24.510652 c73822 opentrons-api[915]: command.DISPENSE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 200, location: Location(point=Point(x=277.38, y=42.74, z=29.400000000000002), labware=A12 of Dye and water on slot D2, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:59:24.557626 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 80.77360635538061, <Axis.Y: 1>: 149.3190092615617, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 396.644, <Axis.Y: 1>: 344.504}
+Dec 03 07:59:24.572351 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:24.600488 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:26.394419 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 298.8565625, <Axis.Y: 1>: 149.4040625, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 178.86641953124996, <Axis.Y: 1>: 344.4407635625}
+Dec 03 07:59:26.395293 c73822 opentrons-api[915]: speed 400.0 decreased by 0.75 because Y speed limit is 300.0
+Dec 03 07:59:26.400718 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 07:59:26.451439 c73822 opentrons-api[915]: speed 400.0 decreased by 0.75 because Y speed limit is 300.0
+Dec 03 07:59:26.451906 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 07:59:26.452279 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:59:27.835284 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 298.8565625, <Axis.Y: 1>: 149.4040625, <Axis.Z_L: 2>: 118.52574999999999}) becomes machine {<Axis.Z_L: 2>: 134.94925, <Axis.X: 0>: 178.86641953124996, <Axis.Y: 1>: 344.4407635625}
+Dec 03 07:59:27.836057 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:27.836775 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:29.427854 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 298.8669964740212, <Axis.Y: 1>: 149.40382708235566, <Axis.Z_L: 2>: 118.531, <Axis.P_L: 5>: 72.75754527162978}) becomes machine {<Axis.P_L: 5>: 72.75754527162978, <Axis.Z_L: 2>: 134.944, <Axis.X: 0>: 178.856, <Axis.Y: 1>: 344.441}
+Dec 03 07:59:30.013748 c73822 opentrons-api[915]: command.BLOW_OUT: instrument: Flex 8-Channel 1000 µL on left mount, location: Location(point=Point(x=277.38, y=42.74, z=29.400000000000002), labware=A12 of Dye and water on slot D2, meniscus_tracking=None)
+Dec 03 07:59:30.060585 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 298.8565625, <Axis.Y: 1>: 149.4040625, <Axis.Z_L: 2>: 118.52574999999999}) becomes machine {<Axis.Z_L: 2>: 134.94925, <Axis.X: 0>: 178.86641953124996, <Axis.Y: 1>: 344.4407635625}
+Dec 03 07:59:30.128042 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 298.8669964740212, <Axis.Y: 1>: 149.40382708235566, <Axis.Z_L: 2>: 118.531, <Axis.P_L: 5>: 76.5}) becomes machine {<Axis.P_L: 5>: 76.5, <Axis.Z_L: 2>: 134.944, <Axis.X: 0>: 178.856, <Axis.Y: 1>: 344.441}
+Dec 03 07:59:30.480436 c73822 opentrons-api[915]: Homing None
+Dec 03 07:59:30.480783 c73822 opentrons-api[915]: home was called with None generating sequence [<Axis.Z_R: 3>, <Axis.Z_L: 2>, <Axis.Z_G: 4>, <Axis.X: 0>, <Axis.Y: 1>, <Axis.P_L: 5>, <Axis.G: 8>]
+Dec 03 07:59:31.083237 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:31.083582 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:34.856937 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 07:59:34.857313 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 07:59:38.036023 c73822 opentrons-api[915]: speed 400.0 decreased by 0.75 because Y speed limit is 300.0
+Dec 03 07:59:38.047787 c73822 opentrons-api[915]: speed 400.0 decreased by 0.75 because Y speed limit is 300.0
+Dec 03 07:59:41.991516 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 30.0 actual speed 0.0
+Dec 03 07:59:45.445115 c73822 opentrons-api[915]: Homing gripper jaw.
+Dec 03 07:59:47.454649 c73822 opentrons-api[915]: command.CAPTURE_IMAGE: resolution: None, zoom: None, contrast: None, brightness: None, saturation: None
+Dec 03 07:59:48.099535 c73822 opentrons-api[915]: Stopped the opentrons-live-stream service.
+Dec 03 07:59:49.807896 c73822 opentrons-api[915]: Successfully captured an image with camera.
+Dec 03 07:59:49.970937 c73822 opentrons-api[915]: Restarted opentrons-live-stream service.
+Dec 03 07:59:50.055675 c73822 opentrons-api[915]: command.ASPIRATE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 100, location: Location(point=Point(x=59.3, y=74.15, z=4.95), labware=A6 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 07:59:52.831903 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 80.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 253.47499999999997}) becomes machine {<Axis.Z_L: 2>: 2.842170943040401e-14, <Axis.X: 0>: 396.64104453125, <Axis.Y: 1>: 344.5089465625}
+Dec 03 07:59:54.671094 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 80.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 130.12574999999998}) becomes machine {<Axis.Z_L: 2>: 123.34925000000001, <Axis.X: 0>: 396.64104453125, <Axis.Y: 1>: 344.5089465625}
+Dec 03 07:59:54.671663 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:54.672054 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:56.694665 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 80.79264210767654, <Axis.Y: 1>: 149.33201246545732, <Axis.Z_L: 2>: 130.132, <Axis.P_L: 5>: 71.6}) becomes machine {<Axis.P_L: 5>: 71.6, <Axis.Z_L: 2>: 123.34299999999999, <Axis.X: 0>: 396.625, <Axis.Y: 1>: 344.491}
+Dec 03 07:59:58.470115 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 80.79264210767654, <Axis.Y: 1>: 149.33201246545732, <Axis.Z_L: 2>: 130.132, <Axis.P_L: 5>: 71.5}) becomes machine {<Axis.P_L: 5>: 71.5, <Axis.Z_L: 2>: 123.34299999999999, <Axis.X: 0>: 396.625, <Axis.Y: 1>: 344.491}
+Dec 03 07:59:58.470745 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:59:58.478050 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 10.473776778220902 actual speed 0.0
+Dec 03 07:59:58.670711 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 80.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 396.64104453125, <Axis.Y: 1>: 344.5089465625}
+Dec 03 07:59:58.671312 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:58.686168 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 07:59:58.686583 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 07:59:59.732882 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 80.79264210767654, <Axis.Y: 1>: 149.33201246545732, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 64.741097}) becomes machine {<Axis.P_L: 5>: 64.741097, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 396.625, <Axis.Y: 1>: 344.491}
+Dec 03 07:59:59.737623 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 46.351442 actual speed 0.0
+Dec 03 08:00:00.037848 c73822 opentrons-api[915]: command.DISPENSE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 100, location: Location(point=Point(x=387.37, y=74.24, z=5.552), labware=A6 of Copy plate on slot D3, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 08:00:00.079063 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 80.79264210767654, <Axis.Y: 1>: 149.33201246545732, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 396.625, <Axis.Y: 1>: 344.491}
+Dec 03 08:00:00.079796 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:00.080487 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:01.894951 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 408.8465625, <Axis.Y: 1>: 149.4040625, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 69.03040553124998, <Axis.Y: 1>: 344.4517625625}
+Dec 03 08:00:01.895487 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 08:00:01.896023 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 08:00:03.335605 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 408.8465625, <Axis.Y: 1>: 149.4040625, <Axis.Z_L: 2>: 94.67774999999997}) becomes machine {<Axis.Z_L: 2>: 158.79725000000002, <Axis.X: 0>: 69.03040553124998, <Axis.Y: 1>: 344.4517625625}
+Dec 03 08:00:03.335970 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:03.336278 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:05.088567 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 408.85395090658324, <Axis.Y: 1>: 149.36482187727842, <Axis.Z_L: 2>: 94.68299999999999, <Axis.P_L: 5>: 72.75754527162978}) becomes machine {<Axis.P_L: 5>: 72.75754527162978, <Axis.Z_L: 2>: 158.792, <Axis.X: 0>: 69.02300000000002, <Axis.Y: 1>: 344.491}
+Dec 03 08:00:05.521933 c73822 opentrons-api[915]: command.BLOW_OUT: instrument: Flex 8-Channel 1000 µL on left mount, location: Location(point=Point(x=387.37, y=74.24, z=12.219999999999999), labware=A6 of Copy plate on slot D3, meniscus_tracking=None)
+Dec 03 08:00:05.550550 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 408.8465625, <Axis.Y: 1>: 149.4040625, <Axis.Z_L: 2>: 101.34574999999998}) becomes machine {<Axis.Z_L: 2>: 152.12925, <Axis.X: 0>: 69.03040553124998, <Axis.Y: 1>: 344.4517625625}
+Dec 03 08:00:05.550956 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:05.551367 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:05.551729 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 08:00:06.002997 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 408.85395090658324, <Axis.Y: 1>: 149.36482187727842, <Axis.Z_L: 2>: 101.345, <Axis.P_L: 5>: 76.5}) becomes machine {<Axis.P_L: 5>: 76.5, <Axis.Z_L: 2>: 152.13, <Axis.X: 0>: 69.02300000000002, <Axis.Y: 1>: 344.491}
+Dec 03 08:00:06.285260 c73822 opentrons-api[915]: command.ASPIRATE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 100, location: Location(point=Point(x=50.3, y=74.15, z=4.95), labware=A5 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 08:00:06.335747 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 408.85395090658324, <Axis.Y: 1>: 149.36482187727842, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 69.02300000000002, <Axis.Y: 1>: 344.491}
+Dec 03 08:00:06.336137 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:06.336464 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:08.041171 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 405.62844453125, <Axis.Y: 1>: 344.5080465625}
+Dec 03 08:00:08.041937 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 08:00:08.042640 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 08:00:09.515040 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 130.12574999999998}) becomes machine {<Axis.Z_L: 2>: 123.34925000000001, <Axis.X: 0>: 405.62844453125, <Axis.Y: 1>: 344.5080465625}
+Dec 03 08:00:09.515889 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:09.516567 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:10.902579 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.7900378314445, <Axis.Y: 1>: 149.33111211499465, <Axis.Z_L: 2>: 130.131, <Axis.P_L: 5>: 71.5}) becomes machine {<Axis.P_L: 5>: 71.5, <Axis.Z_L: 2>: 123.344, <Axis.X: 0>: 405.615, <Axis.Y: 1>: 344.491}
+Dec 03 08:00:10.903093 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 08:00:10.908433 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 24.49489742783178 actual speed 0.0
+Dec 03 08:00:11.360939 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 405.62844453125, <Axis.Y: 1>: 344.5080465625}
+Dec 03 08:00:11.361313 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:11.361629 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:11.362094 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 08:00:12.424913 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.7900378314445, <Axis.Y: 1>: 149.33111211499465, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 64.741097}) becomes machine {<Axis.P_L: 5>: 64.741097, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 405.615, <Axis.Y: 1>: 344.491}
+Dec 03 08:00:12.429014 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 46.351442 actual speed 0.0
+Dec 03 08:00:12.865934 c73822 opentrons-api[915]: command.DISPENSE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 100, location: Location(point=Point(x=378.37, y=74.24, z=5.552), labware=A5 of Copy plate on slot D3, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 08:00:12.905568 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.7900378314445, <Axis.Y: 1>: 149.33111211499465, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 405.615, <Axis.Y: 1>: 344.491}
+Dec 03 08:00:12.905997 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:12.906337 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:14.715339 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 399.8465625, <Axis.Y: 1>: 149.4040625, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 78.01780553124996, <Axis.Y: 1>: 344.4508625625}
+Dec 03 08:00:14.715805 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 08:00:14.716205 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 08:00:16.226730 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 399.8465625, <Axis.Y: 1>: 149.4040625, <Axis.Z_L: 2>: 94.67774999999997}) becomes machine {<Axis.Z_L: 2>: 158.79725000000002, <Axis.X: 0>: 78.01780553124996, <Axis.Y: 1>: 344.4508625625}
+Dec 03 08:00:16.227300 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:16.227754 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:18.022291 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 399.8573550425489, <Axis.Y: 1>: 149.36392212771705, <Axis.Z_L: 2>: 94.68299999999999, <Axis.P_L: 5>: 72.75754527162978}) becomes machine {<Axis.P_L: 5>: 72.75754527162978, <Axis.Z_L: 2>: 158.792, <Axis.X: 0>: 78.00700000000006, <Axis.Y: 1>: 344.491}
+Dec 03 08:00:18.403695 c73822 opentrons-api[915]: command.BLOW_OUT: instrument: Flex 8-Channel 1000 µL on left mount, location: Location(point=Point(x=378.37, y=74.24, z=12.219999999999999), labware=A5 of Copy plate on slot D3, meniscus_tracking=None)
+Dec 03 08:00:18.451761 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 399.8465625, <Axis.Y: 1>: 149.4040625, <Axis.Z_L: 2>: 101.34574999999998}) becomes machine {<Axis.Z_L: 2>: 152.12925, <Axis.X: 0>: 78.01780553124996, <Axis.Y: 1>: 344.4508625625}
+Dec 03 08:00:18.452389 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:18.452886 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:18.453301 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 08:00:18.922925 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 399.8573550425489, <Axis.Y: 1>: 149.36392212771705, <Axis.Z_L: 2>: 101.346, <Axis.P_L: 5>: 76.5}) becomes machine {<Axis.P_L: 5>: 76.5, <Axis.Z_L: 2>: 152.129, <Axis.X: 0>: 78.00700000000006, <Axis.Y: 1>: 344.491}
+Dec 03 08:00:19.217062 c73822 opentrons-api[915]: command.ASPIRATE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 100, location: Location(point=Point(x=41.3, y=74.15, z=4.95), labware=A4 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 08:00:19.262575 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 399.8573550425489, <Axis.Y: 1>: 149.36392212771705, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 78.00700000000006, <Axis.Y: 1>: 344.491}
+Dec 03 08:00:19.263242 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:19.263997 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:21.028655 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 62.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 414.61584453125, <Axis.Y: 1>: 344.5071465625}
+Dec 03 08:00:21.029176 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 08:00:21.029732 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 08:00:22.534280 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 62.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 130.12574999999998}) becomes machine {<Axis.Z_L: 2>: 123.34925000000001, <Axis.X: 0>: 414.61584453125, <Axis.Y: 1>: 344.5071465625}
+Dec 03 08:00:22.534962 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:22.535836 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:23.948177 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 62.788434957245414, <Axis.Y: 1>: 149.3302118646822, <Axis.Z_L: 2>: 130.131, <Axis.P_L: 5>: 71.5}) becomes machine {<Axis.P_L: 5>: 71.5, <Axis.Z_L: 2>: 123.344, <Axis.X: 0>: 414.604, <Axis.Y: 1>: 344.491}
+Dec 03 08:00:23.948497 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 08:00:23.951677 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 24.49489742783178 actual speed 0.0
+Dec 03 08:00:24.438610 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 62.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 414.61584453125, <Axis.Y: 1>: 344.5071465625}
+Dec 03 08:00:24.439041 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:24.439386 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:24.439725 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 08:00:25.452144 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 62.788434957245414, <Axis.Y: 1>: 149.3302118646822, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 64.741097}) becomes machine {<Axis.P_L: 5>: 64.741097, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 414.604, <Axis.Y: 1>: 344.491}
+Dec 03 08:00:25.456254 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 46.351442 actual speed 0.0
+Dec 03 08:00:25.775780 c73822 opentrons-api[915]: command.DISPENSE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 100, location: Location(point=Point(x=369.37, y=74.24, z=5.552), labware=A4 of Copy plate on slot D3, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 08:00:25.825903 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 62.788434957245414, <Axis.Y: 1>: 149.3302118646822, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 414.604, <Axis.Y: 1>: 344.491}
+Dec 03 08:00:25.826669 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:25.827432 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:27.613352 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 390.8465625, <Axis.Y: 1>: 149.4040625, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 87.00520553124994, <Axis.Y: 1>: 344.4499625625}
+Dec 03 08:00:27.614050 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 08:00:27.615132 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 08:00:29.065313 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 390.8465625, <Axis.Y: 1>: 149.4040625, <Axis.Z_L: 2>: 94.67774999999997}) becomes machine {<Axis.Z_L: 2>: 158.79725000000002, <Axis.X: 0>: 87.00520553124994, <Axis.Y: 1>: 344.4499625625}
+Dec 03 08:00:29.068690 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:29.080741 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:30.870032 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 390.8557521683498, <Axis.Y: 1>: 149.3630218774046, <Axis.Z_L: 2>: 94.68299999999999, <Axis.P_L: 5>: 72.75754527162978}) becomes machine {<Axis.P_L: 5>: 72.75754527162978, <Axis.Z_L: 2>: 158.792, <Axis.X: 0>: 86.99600000000004, <Axis.Y: 1>: 344.491}
+Dec 03 08:00:31.284938 c73822 opentrons-api[915]: command.BLOW_OUT: instrument: Flex 8-Channel 1000 µL on left mount, location: Location(point=Point(x=369.37, y=74.24, z=12.219999999999999), labware=A4 of Copy plate on slot D3, meniscus_tracking=None)
+Dec 03 08:00:31.311520 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 390.8465625, <Axis.Y: 1>: 149.4040625, <Axis.Z_L: 2>: 101.34574999999998}) becomes machine {<Axis.Z_L: 2>: 152.12925, <Axis.X: 0>: 87.00520553124994, <Axis.Y: 1>: 344.4499625625}
+Dec 03 08:00:31.311847 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:31.312171 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:31.312628 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 08:00:31.832998 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 390.8557521683498, <Axis.Y: 1>: 149.3630218774046, <Axis.Z_L: 2>: 101.346, <Axis.P_L: 5>: 76.5}) becomes machine {<Axis.P_L: 5>: 76.5, <Axis.Z_L: 2>: 152.129, <Axis.X: 0>: 86.99600000000004, <Axis.Y: 1>: 344.491}
+Dec 03 08:00:32.170334 c73822 opentrons-api[915]: command.ASPIRATE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 100, location: Location(point=Point(x=32.3, y=74.15, z=4.95), labware=A3 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 08:00:32.204782 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 390.8557521683498, <Axis.Y: 1>: 149.3630218774046, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 86.99600000000004, <Axis.Y: 1>: 344.491}
+Dec 03 08:00:32.205360 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:32.214230 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:33.993855 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 53.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 423.60324453124997, <Axis.Y: 1>: 344.5062465625}
+Dec 03 08:00:33.994289 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 08:00:33.994749 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 08:00:35.510598 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 53.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 130.12574999999998}) becomes machine {<Axis.Z_L: 2>: 123.34925000000001, <Axis.X: 0>: 423.60324453124997, <Axis.Y: 1>: 344.5062465625}
+Dec 03 08:00:35.511302 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:35.511742 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:36.972719 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 53.78583068101336, <Axis.Y: 1>: 149.32931151421954, <Axis.Z_L: 2>: 130.131, <Axis.P_L: 5>: 71.5}) becomes machine {<Axis.P_L: 5>: 71.5, <Axis.Z_L: 2>: 123.344, <Axis.X: 0>: 423.594, <Axis.Y: 1>: 344.491}
+Dec 03 08:00:36.983762 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 08:00:36.984356 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 24.49489742783178 actual speed 0.0
+Dec 03 08:00:37.510062 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 53.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 423.60324453124997, <Axis.Y: 1>: 344.5062465625}
+Dec 03 08:00:37.510500 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:37.510888 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:37.511215 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 08:00:38.568504 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 53.78583068101336, <Axis.Y: 1>: 149.32931151421954, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 64.741097}) becomes machine {<Axis.P_L: 5>: 64.741097, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 423.594, <Axis.Y: 1>: 344.491}
+Dec 03 08:00:38.574314 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 46.351442 actual speed 0.0
+Dec 03 08:00:38.974303 c73822 opentrons-api[915]: command.DISPENSE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 100, location: Location(point=Point(x=360.37, y=74.24, z=5.552), labware=A3 of Copy plate on slot D3, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 08:00:39.030568 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 53.78583068101336, <Axis.Y: 1>: 149.32931151421954, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 423.594, <Axis.Y: 1>: 344.491}
+Dec 03 08:00:39.031194 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:39.031737 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:40.799227 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 381.8465625, <Axis.Y: 1>: 149.4040625, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 95.99260553124998, <Axis.Y: 1>: 344.4490625625}
+Dec 03 08:00:40.799849 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 08:00:40.810939 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 08:00:42.353777 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 381.8465625, <Axis.Y: 1>: 149.4040625, <Axis.Z_L: 2>: 94.67774999999997}) becomes machine {<Axis.Z_L: 2>: 158.79725000000002, <Axis.X: 0>: 95.99260553124998, <Axis.Y: 1>: 344.4490625625}
+Dec 03 08:00:42.354211 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:42.354702 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:44.188006 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 381.85314789211776, <Axis.Y: 1>: 149.36212152694193, <Axis.Z_L: 2>: 94.68299999999999, <Axis.P_L: 5>: 72.75754527162978}) becomes machine {<Axis.P_L: 5>: 72.75754527162978, <Axis.Z_L: 2>: 158.792, <Axis.X: 0>: 95.98599999999999, <Axis.Y: 1>: 344.491}
+Dec 03 08:00:44.550046 c73822 opentrons-api[915]: command.BLOW_OUT: instrument: Flex 8-Channel 1000 µL on left mount, location: Location(point=Point(x=360.37, y=74.24, z=12.219999999999999), labware=A3 of Copy plate on slot D3, meniscus_tracking=None)
+Dec 03 08:00:44.584539 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 381.8465625, <Axis.Y: 1>: 149.4040625, <Axis.Z_L: 2>: 101.34574999999998}) becomes machine {<Axis.Z_L: 2>: 152.12925, <Axis.X: 0>: 95.99260553124998, <Axis.Y: 1>: 344.4490625625}
+Dec 03 08:00:44.584909 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:44.585230 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:44.585568 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 08:00:45.083291 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 381.85314789211776, <Axis.Y: 1>: 149.36212152694193, <Axis.Z_L: 2>: 101.345, <Axis.P_L: 5>: 76.5}) becomes machine {<Axis.P_L: 5>: 76.5, <Axis.Z_L: 2>: 152.13, <Axis.X: 0>: 95.98599999999999, <Axis.Y: 1>: 344.491}
+Dec 03 08:00:45.386372 c73822 opentrons-api[915]: command.ASPIRATE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 100, location: Location(point=Point(x=23.3, y=74.15, z=4.95), labware=A2 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 08:00:45.443445 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 381.85314789211776, <Axis.Y: 1>: 149.36212152694193, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 95.98599999999999, <Axis.Y: 1>: 344.491}
+Dec 03 08:00:45.443831 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:45.444167 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:47.199683 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 44.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 432.59064453125, <Axis.Y: 1>: 344.5053465625}
+Dec 03 08:00:47.200112 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 08:00:47.200485 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 08:00:48.674675 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 44.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 130.12574999999998}) becomes machine {<Axis.Z_L: 2>: 123.34925000000001, <Axis.X: 0>: 432.59064453125, <Axis.Y: 1>: 344.5053465625}
+Dec 03 08:00:48.675105 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:48.675455 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:50.092524 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 44.790236219011966, <Axis.Y: 1>: 149.3284118648084, <Axis.Z_L: 2>: 130.131, <Axis.P_L: 5>: 71.5}) becomes machine {<Axis.P_L: 5>: 71.5, <Axis.Z_L: 2>: 123.344, <Axis.X: 0>: 432.577, <Axis.Y: 1>: 344.491}
+Dec 03 08:00:50.097792 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 08:00:50.098228 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 24.49489742783178 actual speed 0.0
+Dec 03 08:00:50.583459 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 44.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 432.59064453125, <Axis.Y: 1>: 344.5053465625}
+Dec 03 08:00:50.583791 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:50.584077 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:50.584374 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 08:00:51.621053 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 44.790236219011966, <Axis.Y: 1>: 149.3284118648084, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 64.741097}) becomes machine {<Axis.P_L: 5>: 64.741097, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 432.577, <Axis.Y: 1>: 344.491}
+Dec 03 08:00:51.627804 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 46.351442 actual speed 0.0
+Dec 03 08:00:51.954560 c73822 opentrons-api[915]: command.DISPENSE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 100, location: Location(point=Point(x=351.37, y=74.24, z=5.552), labware=A2 of Copy plate on slot D3, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 08:00:52.029370 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 44.790236219011966, <Axis.Y: 1>: 149.3284118648084, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 432.577, <Axis.Y: 1>: 344.491}
+Dec 03 08:00:52.030045 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:52.030705 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:53.852155 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 372.8465625, <Axis.Y: 1>: 149.4040625, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 104.98000553124996, <Axis.Y: 1>: 344.4481625625}
+Dec 03 08:00:53.852527 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 08:00:53.852839 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 08:00:55.338042 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 372.8465625, <Axis.Y: 1>: 149.4040625, <Axis.Z_L: 2>: 94.67774999999997}) becomes machine {<Axis.Z_L: 2>: 158.79725000000002, <Axis.X: 0>: 104.98000553124996, <Axis.Y: 1>: 344.4481625625}
+Dec 03 08:00:55.338619 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:55.339090 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:57.216059 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 372.85755343011635, <Axis.Y: 1>: 149.3612218775308, <Axis.Z_L: 2>: 94.68299999999999, <Axis.P_L: 5>: 72.75754527162978}) becomes machine {<Axis.P_L: 5>: 72.75754527162978, <Axis.Z_L: 2>: 158.792, <Axis.X: 0>: 104.96900000000005, <Axis.Y: 1>: 344.491}
+Dec 03 08:00:57.554274 c73822 opentrons-api[915]: command.BLOW_OUT: instrument: Flex 8-Channel 1000 µL on left mount, location: Location(point=Point(x=351.37, y=74.24, z=12.219999999999999), labware=A2 of Copy plate on slot D3, meniscus_tracking=None)
+Dec 03 08:00:57.586114 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 372.8465625, <Axis.Y: 1>: 149.4040625, <Axis.Z_L: 2>: 101.34574999999998}) becomes machine {<Axis.Z_L: 2>: 152.12925, <Axis.X: 0>: 104.98000553124996, <Axis.Y: 1>: 344.4481625625}
+Dec 03 08:00:57.586829 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:57.587418 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:57.588031 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 08:00:58.144595 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 372.85755343011635, <Axis.Y: 1>: 149.3612218775308, <Axis.Z_L: 2>: 101.346, <Axis.P_L: 5>: 76.5}) becomes machine {<Axis.P_L: 5>: 76.5, <Axis.Z_L: 2>: 152.129, <Axis.X: 0>: 104.96900000000005, <Axis.Y: 1>: 344.491}
+Dec 03 08:00:58.473896 c73822 opentrons-api[915]: command.ASPIRATE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 100, location: Location(point=Point(x=14.3, y=74.15, z=4.95), labware=A1 of Dilution plate on slot D1, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 08:00:58.528860 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 372.85755343011635, <Axis.Y: 1>: 149.3612218775308, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 104.96900000000005, <Axis.Y: 1>: 344.491}
+Dec 03 08:00:58.529246 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:00:58.529568 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:01:00.268603 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 35.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 441.57804453125, <Axis.Y: 1>: 344.5044465625}
+Dec 03 08:01:00.269285 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 08:01:00.270061 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 08:01:01.770269 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 35.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 130.12574999999998}) becomes machine {<Axis.Z_L: 2>: 123.34925000000001, <Axis.X: 0>: 441.57804453125, <Axis.Y: 1>: 344.5044465625}
+Dec 03 08:01:01.770638 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:01:01.770936 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:01:03.204939 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 35.78763194277991, <Axis.Y: 1>: 149.32751151434573, <Axis.Z_L: 2>: 130.131, <Axis.P_L: 5>: 71.5}) becomes machine {<Axis.P_L: 5>: 71.5, <Axis.Z_L: 2>: 123.344, <Axis.X: 0>: 441.567, <Axis.Y: 1>: 344.491}
+Dec 03 08:01:03.205269 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 08:01:03.205759 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 24.49489742783178 actual speed 0.0
+Dec 03 08:01:03.707550 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 35.7765625, <Axis.Y: 1>: 149.3140625, <Axis.Z_L: 2>: 94.07574999999997}) becomes machine {<Axis.Z_L: 2>: 159.39925000000002, <Axis.X: 0>: 441.57804453125, <Axis.Y: 1>: 344.5044465625}
+Dec 03 08:01:03.708562 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:01:03.709469 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:01:03.710619 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 08:01:04.723246 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 35.78763194277991, <Axis.Y: 1>: 149.32751151434573, <Axis.Z_L: 2>: 94.078, <Axis.P_L: 5>: 64.741097}) becomes machine {<Axis.P_L: 5>: 64.741097, <Axis.Z_L: 2>: 159.397, <Axis.X: 0>: 441.567, <Axis.Y: 1>: 344.491}
+Dec 03 08:01:04.743022 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 46.351442 actual speed 0.0
+Dec 03 08:01:05.081270 c73822 opentrons-api[915]: command.DISPENSE: instrument: Flex 8-Channel 1000 µL on left mount, volume: 100, location: Location(point=Point(x=342.37, y=74.24, z=5.552), labware=A1 of Copy plate on slot D3, meniscus_tracking=None), rate: 1.0, end_location: None
+Dec 03 08:01:05.133364 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 35.78763194277991, <Axis.Y: 1>: 149.32751151434573, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 441.567, <Axis.Y: 1>: 344.491}
+Dec 03 08:01:05.134246 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:01:05.134971 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:01:06.905576 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 363.8465625, <Axis.Y: 1>: 149.4040625, <Axis.Z_L: 2>: 198.12574999999998}) becomes machine {<Axis.Z_L: 2>: 55.34925000000001, <Axis.X: 0>: 113.96740553124994, <Axis.Y: 1>: 344.4472625625}
+Dec 03 08:01:06.906265 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 08:01:06.906705 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 08:01:08.386060 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 363.8465625, <Axis.Y: 1>: 149.4040625, <Axis.Z_L: 2>: 94.67774999999997}) becomes machine {<Axis.Z_L: 2>: 158.79725000000002, <Axis.X: 0>: 113.96740553124994, <Axis.Y: 1>: 344.4472625625}
+Dec 03 08:01:08.386561 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:01:08.387044 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:01:10.161393 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 363.8549491538843, <Axis.Y: 1>: 149.36032152706812, <Axis.Z_L: 2>: 94.68299999999999, <Axis.P_L: 5>: 72.75754527162978}) becomes machine {<Axis.P_L: 5>: 72.75754527162978, <Axis.Z_L: 2>: 158.792, <Axis.X: 0>: 113.95900000000006, <Axis.Y: 1>: 344.491}
+Dec 03 08:01:10.601980 c73822 opentrons-api[915]: command.BLOW_OUT: instrument: Flex 8-Channel 1000 µL on left mount, location: Location(point=Point(x=342.37, y=74.24, z=12.219999999999999), labware=A1 of Copy plate on slot D3, meniscus_tracking=None)
+Dec 03 08:01:10.631131 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 363.8465625, <Axis.Y: 1>: 149.4040625, <Axis.Z_L: 2>: 101.34574999999998}) becomes machine {<Axis.Z_L: 2>: 152.12925, <Axis.X: 0>: 113.96740553124994, <Axis.Y: 1>: 344.4472625625}
+Dec 03 08:01:10.631678 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:01:10.632188 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:01:10.632632 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 08:01:11.190743 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 363.8549491538843, <Axis.Y: 1>: 149.36032152706812, <Axis.Z_L: 2>: 101.346, <Axis.P_L: 5>: 76.5}) becomes machine {<Axis.P_L: 5>: 76.5, <Axis.Z_L: 2>: 152.129, <Axis.X: 0>: 113.95900000000006, <Axis.Y: 1>: 344.491}
+Dec 03 08:01:11.614849 c73822 opentrons-api[915]: Homing None
+Dec 03 08:01:11.615311 c73822 opentrons-api[915]: home was called with None generating sequence [<Axis.Z_R: 3>, <Axis.Z_L: 2>, <Axis.Z_G: 4>, <Axis.X: 0>, <Axis.Y: 1>, <Axis.P_L: 5>, <Axis.G: 8>]
+Dec 03 08:01:12.326926 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:01:12.327325 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:01:16.272481 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 08:01:16.272781 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 08:01:16.273153 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 08:01:19.295729 c73822 opentrons-api[915]: speed 400.0 decreased by 0.75 because Y speed limit is 300.0
+Dec 03 08:01:19.310734 c73822 opentrons-api[915]: speed 400.0 decreased by 0.75 because Y speed limit is 300.0
+Dec 03 08:01:23.264240 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 30.0 actual speed 0.0
+Dec 03 08:01:26.638970 c73822 opentrons-api[915]: Homing gripper jaw.
+Dec 03 08:01:28.638906 c73822 opentrons-api[915]: command.CAPTURE_IMAGE: resolution: None, zoom: None, contrast: None, brightness: None, saturation: None
+Dec 03 08:01:29.251480 c73822 opentrons-api[915]: Stopped the opentrons-live-stream service.
+Dec 03 08:01:30.954793 c73822 opentrons-api[915]: Successfully captured an image with camera.
+Dec 03 08:01:31.238292 c73822 opentrons-api[915]: Restarted opentrons-live-stream service.
+Dec 03 08:01:31.381898 c73822 opentrons-api[915]: command.RETURN_TIP: 
+Dec 03 08:01:31.382499 c73822 opentrons-api[915]: command.DROP_TIP: instrument: Flex 8-Channel 1000 µL on left mount, location: A5 of Tips C1 on slot C1
+Dec 03 08:01:34.153774 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.8565625, <Axis.Y: 1>: 256.5440625, <Axis.Z_L: 2>: 253.47499999999997}) becomes machine {<Axis.Z_L: 2>: 2.842170943040401e-14, <Axis.X: 0>: 405.62361753125, <Axis.Y: 1>: 237.2887775625}
+Dec 03 08:01:35.845050 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.8565625, <Axis.Y: 1>: 256.5440625, <Axis.Z_L: 2>: 109.73374999999999}) becomes machine {<Axis.Z_L: 2>: 143.74125, <Axis.X: 0>: 405.62361753125, <Axis.Y: 1>: 237.2887775625}
+Dec 03 08:01:35.845621 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:01:35.846217 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:01:38.084259 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.87121018429173, <Axis.Y: 1>: 256.5578429053089, <Axis.Z_L: 2>: 109.73999999999998, <Axis.P_L: 5>: 71.6}) becomes machine {<Axis.P_L: 5>: 71.6, <Axis.Z_L: 2>: 143.735, <Axis.X: 0>: 405.609, <Axis.Y: 1>: 237.27500000000003}
+Dec 03 08:01:39.756220 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.87121018429173, <Axis.Y: 1>: 256.5578429053089, <Axis.Z_L: 2>: 109.73999999999998, <Axis.P_L: 5>: 71.5}) becomes machine {<Axis.P_L: 5>: 71.5, <Axis.Z_L: 2>: 143.735, <Axis.X: 0>: 405.609, <Axis.Y: 1>: 237.27500000000003}
+Dec 03 08:01:39.756547 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 08:01:39.756885 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 10.473776778220902 actual speed 0.0
+Dec 03 08:01:40.000342 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 71.87121018429173, <Axis.Y: 1>: 256.5578429053089, <Axis.Z_L: 2>: 109.73999999999998, <Axis.P_L: 5>: 91.5}) becomes machine {<Axis.P_L: 5>: 91.5, <Axis.Z_L: 2>: 143.735, <Axis.X: 0>: 405.609, <Axis.Y: 1>: 237.27500000000003}
+Dec 03 08:01:40.001238 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 08:01:40.002169 c73822 opentrons-api[915]: Skipping move block with time -0.0 (<1.5e-05)
+Dec 03 08:01:40.005541 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 45.8257569495584 actual speed 10.0
+Dec 03 08:01:42.146530 c73822 opentrons-api[915]: Moving to target Pos: OrderedDict({<Axis.X: 0>: 82.87121018429173, <Axis.Y: 1>: 256.5578429053089, <Axis.Z_L: 2>: 109.73999999999998, <Axis.Z_R: 3>: 253.475, <Axis.Z_G: 4>: 253.475, <Axis.P_L: 5>: 91.5, <Axis.P_R: 6>: 0, <Axis.G: 8>: 0.0})
+Dec 03 08:01:42.146938 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 82.87121018429173, <Axis.Y: 1>: 256.5578429053089, <Axis.Z_L: 2>: 109.73999999999998, <Axis.Z_R: 3>: 253.475, <Axis.Z_G: 4>: 253.475, <Axis.P_L: 5>: 91.5, <Axis.P_R: 6>: 0, <Axis.G: 8>: 0.0}) becomes machine {<Axis.P_L: 5>: 91.5, <Axis.P_R: 6>: 0, <Axis.G: 8>: 0.0, <Axis.Z_L: 2>: 143.735, <Axis.X: 0>: 394.6244, <Axis.Y: 1>: 237.27610000000004, <Axis.Z_R: 3>: 0.0, <Axis.Z_G: 4>: 0.0}
+Dec 03 08:01:42.147300 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 08:01:42.147645 c73822 opentrons-api[915]: arguments to move resulted in a malformed target.
+Dec 03 08:01:42.147974 c73822 opentrons-api[915]: arguments to move resulted in a malformed target.
+Dec 03 08:01:42.148301 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 08:01:42.148632 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 08:01:42.152322 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 10.0 actual speed 0.0
+Dec 03 08:01:42.683594 c73822 opentrons-api[915]: Move: deck OrderedDict({<Axis.X: 0>: 82.87161151626154, <Axis.Y: 1>: 256.5589430554571, <Axis.Z_L: 2>: 109.73999999999998, <Axis.P_L: 5>: 71.5}) becomes machine {<Axis.P_L: 5>: 71.5, <Axis.Z_L: 2>: 143.735, <Axis.X: 0>: 394.624, <Axis.Y: 1>: 237.27500000000003}
+Dec 03 08:01:42.683949 c73822 opentrons-api[915]: speed 400.0 decreased by 0.175 because P_L speed limit is 70.0
+Dec 03 08:01:42.684317 c73822 opentrons-api[915]: speed 400.0 decreased by 0.175 because P_L speed limit is 70.0
+Dec 03 08:01:42.684651 c73822 opentrons-api[915]: Skipping move block with time 0.0 (<1.5e-05)
+Dec 03 08:01:42.688018 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 45.8257569495584 actual speed 0.0
+Dec 03 08:01:43.651091 c73822 opentrons-api[915]: Updating tip rack diameter on pipette mount: LEFT, tip diameter: 0 mm
+Dec 03 08:01:43.701597 c73822 opentrons-api[915]: Homing None
+Dec 03 08:01:43.702226 c73822 opentrons-api[915]: home was called with None generating sequence [<Axis.Z_R: 3>, <Axis.Z_L: 2>, <Axis.Z_G: 4>, <Axis.X: 0>, <Axis.Y: 1>, <Axis.P_L: 5>, <Axis.G: 8>]
+Dec 03 08:01:44.402956 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:01:44.403293 c73822 opentrons-api[915]: speed 400.0 decreased by 0.25 because Z_L speed limit is 100.0
+Dec 03 08:01:48.195772 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 08:01:48.196117 c73822 opentrons-api[915]: speed 400.0 decreased by 0.875 because X speed limit is 350.0
+Dec 03 08:01:51.992288 c73822 opentrons-api[915]: speed 400.0 decreased by 0.75 because Y speed limit is 300.0
+Dec 03 08:01:51.992635 c73822 opentrons-api[915]: speed 400.0 decreased by 0.75 because Y speed limit is 300.0
+Dec 03 08:01:55.553593 c73822 opentrons-api[915]: Slowing down the plunger flow rate, commanded speed 30.0 actual speed 0.0
+Dec 03 08:01:58.807439 c73822 opentrons-api[915]: Homing gripper jaw.
+Dec 03 08:02:00.778065 c73822 opentrons-api[915]: command.CAPTURE_IMAGE: resolution: None, zoom: None, contrast: None, brightness: None, saturation: None
+Dec 03 08:02:01.412344 c73822 opentrons-api[915]: Stopped the opentrons-live-stream service.
+Dec 03 08:02:03.127670 c73822 opentrons-api[915]: Successfully captured an image with camera.
+Dec 03 08:02:03.317512 c73822 opentrons-api[915]: Restarted opentrons-live-stream service.
+Dec 03 08:02:03.370210 c73822 opentrons-api[915]: command.COMMENT: 
+Dec 03 08:02:03.472278 c73822 opentrons-api[915]: Setting status bar state to StatusBarState.UPDATING
+Dec 03 08:02:06.387449 c73822 opentrons-api[915]: received error ErrorCode.timeout trying to disable NodeId.pipette_left 
+Dec 03 08:02:06.827071 c73822 opentrons-api[915]: Received error message ErrorMessage(payload=ErrorMessagePayload(message_index=UInt32Field(value=0), severity=ErrorSeverityField(value=warning), error_code=ErrorCodeField(value=stop_requested)), payload_type=<class 'opentrons_hardware.firmware_bindings.messages.payloads.ErrorMessagePayload'>, message_id=<MessageId.error_message: 2>)
+Dec 03 08:02:06.829828 c73822 opentrons-api[915]: Received error message ErrorMessage(payload=ErrorMessagePayload(message_index=UInt32Field(value=0), severity=ErrorSeverityField(value=warning), error_code=ErrorCodeField(value=stop_requested)), payload_type=<class 'opentrons_hardware.firmware_bindings.messages.payloads.ErrorMessagePayload'>, message_id=<MessageId.error_message: 2>)
+Dec 03 08:02:06.832437 c73822 opentrons-api[915]: Received error message ErrorMessage(payload=ErrorMessagePayload(message_index=UInt32Field(value=0), severity=ErrorSeverityField(value=warning), error_code=ErrorCodeField(value=stop_requested)), payload_type=<class 'opentrons_hardware.firmware_bindings.messages.payloads.ErrorMessagePayload'>, message_id=<MessageId.error_message: 2>)
+Dec 03 08:02:06.837110 c73822 opentrons-api[915]: Received error message ErrorMessage(payload=ErrorMessagePayload(message_index=UInt32Field(value=0), severity=ErrorSeverityField(value=warning), error_code=ErrorCodeField(value=stop_requested)), payload_type=<class 'opentrons_hardware.firmware_bindings.messages.payloads.ErrorMessagePayload'>, message_id=<MessageId.error_message: 2>)
+Dec 03 08:02:06.839868 c73822 opentrons-api[915]: Received error message ErrorMessage(payload=ErrorMessagePayload(message_index=UInt32Field(value=0), severity=ErrorSeverityField(value=warning), error_code=ErrorCodeField(value=stop_requested)), payload_type=<class 'opentrons_hardware.firmware_bindings.messages.payloads.ErrorMessagePayload'>, message_id=<MessageId.error_message: 2>)
+Dec 03 08:02:06.844566 c73822 opentrons-api[915]: Received error message ErrorMessage(payload=ErrorMessagePayload(message_index=UInt32Field(value=0), severity=ErrorSeverityField(value=warning), error_code=ErrorCodeField(value=stop_requested)), payload_type=<class 'opentrons_hardware.firmware_bindings.messages.payloads.ErrorMessagePayload'>, message_id=<MessageId.error_message: 2>)
+Dec 03 08:02:06.848141 c73822 opentrons-api[915]: Received error message ErrorMessage(payload=ErrorMessagePayload(message_index=UInt32Field(value=0), severity=ErrorSeverityField(value=warning), error_code=ErrorCodeField(value=stop_requested)), payload_type=<class 'opentrons_hardware.firmware_bindings.messages.payloads.ErrorMessagePayload'>, message_id=<MessageId.error_message: 2>)
+Dec 03 08:02:07.120276 c73822 opentrons-api[915]: Received error message ErrorMessage(payload=ErrorMessagePayload(message_index=UInt32Field(value=0), severity=ErrorSeverityField(value=warning), error_code=ErrorCodeField(value=stop_requested)), payload_type=<class 'opentrons_hardware.firmware_bindings.messages.payloads.ErrorMessagePayload'>, message_id=<MessageId.error_message: 2>)
+Dec 03 08:02:07.127098 c73822 opentrons-api[915]: Received error message ErrorMessage(payload=ErrorMessagePayload(message_index=UInt32Field(value=0), severity=ErrorSeverityField(value=warning), error_code=ErrorCodeField(value=stop_requested)), payload_type=<class 'opentrons_hardware.firmware_bindings.messages.payloads.ErrorMessagePayload'>, message_id=<MessageId.error_message: 2>)
+Dec 03 08:02:07.132093 c73822 opentrons-api[915]: Received error message ErrorMessage(payload=ErrorMessagePayload(message_index=UInt32Field(value=0), severity=ErrorSeverityField(value=warning), error_code=ErrorCodeField(value=stop_requested)), payload_type=<class 'opentrons_hardware.firmware_bindings.messages.payloads.ErrorMessagePayload'>, message_id=<MessageId.error_message: 2>)
+Dec 03 08:02:07.140092 c73822 opentrons-api[915]: Received error message ErrorMessage(payload=ErrorMessagePayload(message_index=UInt32Field(value=0), severity=ErrorSeverityField(value=warning), error_code=ErrorCodeField(value=stop_requested)), payload_type=<class 'opentrons_hardware.firmware_bindings.messages.payloads.ErrorMessagePayload'>, message_id=<MessageId.error_message: 2>)
+Dec 03 08:02:07.143281 c73822 opentrons-api[915]: Received error message ErrorMessage(payload=ErrorMessagePayload(message_index=UInt32Field(value=0), severity=ErrorSeverityField(value=warning), error_code=ErrorCodeField(value=stop_requested)), payload_type=<class 'opentrons_hardware.firmware_bindings.messages.payloads.ErrorMessagePayload'>, message_id=<MessageId.error_message: 2>)
+Dec 03 08:02:07.148562 c73822 opentrons-api[915]: Received error message ErrorMessage(payload=ErrorMessagePayload(message_index=UInt32Field(value=0), severity=ErrorSeverityField(value=warning), error_code=ErrorCodeField(value=stop_requested)), payload_type=<class 'opentrons_hardware.firmware_bindings.messages.payloads.ErrorMessagePayload'>, message_id=<MessageId.error_message: 2>)
+Dec 03 08:02:07.152317 c73822 opentrons-api[915]: Received error message ErrorMessage(payload=ErrorMessagePayload(message_index=UInt32Field(value=0), severity=ErrorSeverityField(value=warning), error_code=ErrorCodeField(value=stop_requested)), payload_type=<class 'opentrons_hardware.firmware_bindings.messages.payloads.ErrorMessagePayload'>, message_id=<MessageId.error_message: 2>)
+Dec 03 08:02:07.388487 c73822 opentrons-api[915]: Resetting OT3API
+Dec 03 08:02:07.389031 c73822 opentrons-api[915]: loaded: gripperV1.3, gripper offset: GripperCalibrationOffset(offset=Point(x=-0.5625, y=-0.046875, z=-0.4801249999999797), source=<SourceType.user: 'user'>, status=CalibrationStatus(markedBad=False, source=None, markedAt=None), last_modified=datetime.datetime(2025, 12, 11, 2, 49, 41, 982268, tzinfo=datetime.timezone.utc))
+Dec 03 08:02:07.389731 c73822 opentrons-api[915]: cache_instruments: must configure because gripper now attached or changed config
+Dec 03 08:02:07.390411 c73822 opentrons-api[915]: loaded: p1000_multi_v3.5, pipette offset: (0.0234375, 1.3359375, 0.27924999999997624)
+Dec 03 08:02:07.391079 c73822 opentrons-api[915]: cache_instruments: must configure because LEFT now attached or changed
+Dec 03 08:02:07.391658 c73822 opentrons-api[915]: Reconfiguring instrument cache
+Dec 03 08:02:07.392137 c73822 opentrons-api[915]: Setting gantry load to GantryLoad.LOW_THROUGHPUT
+Dec 03 08:02:07.480751 c73822 opentrons-api[915]: resetting tip detector for mount OT3Mount.LEFT
+Dec 03 08:02:07.481238 c73822 opentrons-api[915]: resetting tip detector for mount OT3Mount.RIGHT
+Dec 03 08:02:07.543617 c73822 opentrons-api[915]: Homing [<Axis.Z_G: 4>]
+Dec 03 08:02:07.544261 c73822 opentrons-api[915]: home was called with [<Axis.Z_G: 4>] generating sequence [<Axis.Z_G: 4>]
+Dec 03 08:02:08.162189 c73822 opentrons-api[915]: Homing [<Axis.X: 0>, <Axis.Y: 1>, <Axis.Z_L: 2>, <Axis.Z_R: 3>]
+Dec 03 08:02:08.162640 c73822 opentrons-api[915]: home was called with [<Axis.X: 0>, <Axis.Y: 1>, <Axis.Z_L: 2>, <Axis.Z_R: 3>] generating sequence [<Axis.Z_R: 3>, <Axis.Z_L: 2>, <Axis.X: 0>, <Axis.Y: 1>]
+Dec 03 08:02:10.666800 c73822 opentrons-api[915]: Restarted opentrons-live-stream service.
+Dec 03 08:02:11.159627 c73822 opentrons-api[915]: Setting status bar state to StatusBarState.RUN_COMPLETED

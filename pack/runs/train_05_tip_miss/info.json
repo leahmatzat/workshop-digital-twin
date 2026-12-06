@@ -1,0 +1,19 @@
+{
+ "name": "train_05_tip_miss",
+ "columns": 12,
+ "tip_column_used": 1,
+ "run_status": "stopped",
+ "time_zero": "every t_s in this folder is seconds after the run was started (play)",
+ "iphone_video_starts_at_s": -2.09,
+ "robot_video_parts": [
+  {
+   "file": "video_robot_1.mp4",
+   "starts_at_s": 4.34
+  }
+ ],
+ "label": {
+  "fault": "tip_miss",
+  "detail": "",
+  "note": "tip column was empty; robot stopped at the first pick-up with error 3003"
+ }
+}

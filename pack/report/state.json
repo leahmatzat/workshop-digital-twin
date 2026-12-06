@@ -1,0 +1,2049 @@
+{
+ "headline": "Live adapters built and replay-tested: same calls as training, no false alarms; low water needs the robot's photos.",
+ "stage": 8,
+ "sections": {
+  "setup": {
+   "title": "Setup",
+   "lead": "Environment installed and checked, every run inventoried, and the protocol's normal timeline extracted from a normal run's step log.",
+   "blocks": [
+    {
+     "type": "table",
+     "columns": [
+      "Item",
+      "Status"
+     ],
+     "rows": [
+      [
+       "Python",
+       "3.13.9"
+      ],
+      [
+       "OpenCV",
+       "5.1.0"
+      ],
+      [
+       "numpy",
+       "2.3.5"
+      ],
+      [
+       "Tip-count starter (count_tips.py)",
+       {
+        "v": "runs, mean train error 0.20 tips",
+        "tone": "good"
+       }
+      ],
+      [
+       "Video",
+       "robot camera 960\u00d7540 @ 15 fps (split into parts), iPhone 960\u00d7720 @ 15 fps"
+      ],
+      [
+       "Checkpoint photos",
+       "1920\u00d71080 robot camera: 00_start, 01_water, 03_dilution, 04_copy, 05_end"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Run",
+      "Set",
+      "Label",
+      "Detail",
+      "Cols",
+      "Tip col",
+      "Length s",
+      "Steps",
+      "Robot error",
+      "Video parts",
+      "Photos"
+     ],
+     "numeric": [
+      4,
+      5,
+      6,
+      7,
+      9,
+      10
+     ],
+     "rows": [
+      [
+       "test_A",
+       "test",
+       {
+        "v": "unknown",
+        "tone": "muted"
+       },
+       "",
+       6,
+       11,
+       "319",
+       109,
+       "",
+       4,
+       5
+      ],
+      [
+       "test_B",
+       "test",
+       {
+        "v": "unknown",
+        "tone": "muted"
+       },
+       "",
+       6,
+       7,
+       "321",
+       109,
+       "",
+       1,
+       5
+      ],
+      [
+       "test_C",
+       "test",
+       {
+        "v": "unknown",
+        "tone": "muted"
+       },
+       "",
+       6,
+       12,
+       "317",
+       109,
+       "",
+       1,
+       5
+      ],
+      [
+       "test_D",
+       "test",
+       {
+        "v": "unknown",
+        "tone": "muted"
+       },
+       "",
+       6,
+       9,
+       "320",
+       109,
+       "",
+       2,
+       5
+      ],
+      [
+       "train_01_normal_12col",
+       "train",
+       {
+        "v": "normal",
+        "tone": "good"
+       },
+       "",
+       12,
+       3,
+       "577",
+       223,
+       "",
+       2,
+       5
+      ],
+      [
+       "train_02_normal",
+       "train",
+       {
+        "v": "normal",
+        "tone": "good"
+       },
+       "",
+       6,
+       4,
+       "319",
+       109,
+       "",
+       2,
+       5
+      ],
+      [
+       "train_03_normal",
+       "train",
+       {
+        "v": "normal",
+        "tone": "good"
+       },
+       "",
+       6,
+       5,
+       "319",
+       109,
+       "",
+       1,
+       5
+      ],
+      [
+       "train_04_normal",
+       "train",
+       {
+        "v": "normal",
+        "tone": "good"
+       },
+       "",
+       6,
+       6,
+       "319",
+       109,
+       "",
+       2,
+       5
+      ],
+      [
+       "train_05_tip_miss",
+       "train",
+       {
+        "v": "tip_miss",
+        "tone": "bad"
+       },
+       "",
+       12,
+       1,
+       "26",
+       23,
+       "error 3003 at 16s",
+       1,
+       1
+      ],
+      [
+       "train_06_missing_tips",
+       "train",
+       {
+        "v": "missing_tips",
+        "tone": "bad"
+       },
+       "B D G",
+       6,
+       8,
+       "319",
+       109,
+       "",
+       3,
+       5
+      ],
+      [
+       "train_07_low_water",
+       "train",
+       {
+        "v": "low_water",
+        "tone": "bad"
+       },
+       "",
+       6,
+       10,
+       "321",
+       109,
+       "",
+       4,
+       5
+      ],
+      [
+       "train_08_plates_swapped_photo_only",
+       "train",
+       {
+        "v": "plates_swapped",
+        "tone": "bad"
+       },
+       "deep-well plate and clear plate swapped (D1 <-> D3)",
+       "",
+       "",
+       "",
+       0,
+       "",
+       0,
+       3
+      ]
+     ],
+     "caption": "Only tip_miss leaves a trace in the robot's own step log. Every other run has 109 steps and finishes in about 319 s."
+    },
+    {
+     "type": "timeline",
+     "total": 318.824,
+     "phases": [
+      {
+       "name": "tip pick-up",
+       "t0": 9.599,
+       "t1": 21.372
+      },
+      {
+       "name": "water",
+       "t0": 21.382,
+       "t1": 55.112
+      },
+      {
+       "name": "dye",
+       "t0": 75.059,
+       "t1": 90.86
+      },
+      {
+       "name": "carry",
+       "t0": 90.872,
+       "t1": 163.912
+      },
+      {
+       "name": "copy",
+       "t0": 183.399,
+       "t1": 266.603
+      },
+      {
+       "name": "return tip",
+       "t0": 286.074,
+       "t1": 298.858
+      }
+     ],
+     "marks": [
+      {
+       "name": "00_start",
+       "t": 7.006
+      },
+      {
+       "name": "01_water",
+       "t": 72.368
+      },
+      {
+       "name": "03_dilution",
+       "t": 180.893
+      },
+      {
+       "name": "04_copy",
+       "t": 283.638
+      },
+      {
+       "name": "05_end",
+       "t": 316.2
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Normal 6-column run (train_02), from steps.csv. Claret ticks are the checkpoint photos; the watcher compares the deck against the twin at each one."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Logs record the volume each command asked for, never what moved: aspirates happen at a fixed height with no liquid tracking.",
+      "The tip sensor reads one value for all 8 channels, so missing_tips is invisible to it.",
+      "So the camera has to do most of the work, and most faults are set up before the run starts: the 00_start photo is the first chance to catch them."
+     ]
+    }
+   ],
+   "order": 0
+  },
+  "regions": {
+   "title": "Camera regions",
+   "lead": "Where the watcher looks. The robot camera does not move between runs (phase correlation shift under 0.15 px across all 12 runs), so fixed regions work; the iPhone is hand-placed and shifts by a few pixels, so each iPhone frame is aligned to a reference first.",
+   "blocks": [
+    {
+     "type": "img",
+     "src": "img/regions.jpg",
+     "caption": "Robot camera, end of a normal run. Regions found from where dye appears between the start and end photos of the normal runs."
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Region",
+      "What it measures",
+      "Resolution"
+     ],
+     "rows": [
+      [
+       "Tip column (8 holes)",
+       "Is each tip there before the run starts (dark hole = no tip)",
+       "about 8 px between holes"
+      ],
+      [
+       "Dye well (D2 well 1)",
+       "How much dye is in the trough; iPhone front view is sharper",
+       "robot 40\u00d756 px; iPhone 48\u00d7100 px"
+      ],
+      [
+       "D1 deep-well plate, columns 1\u20136",
+       "Colour added during the dilution, per row and per column",
+       "about 7 px per column"
+      ],
+      [
+       "D3 clear plate, columns 1\u20136",
+       "Colour copied to the clear plate, per row, column and well",
+       "about 6\u00d76 px per well"
+      ],
+      [
+       "Exposure patch (bare deck, C3)",
+       "Corrects the camera's exposure, which shifts ~5% between photos",
+       ""
+      ]
+     ]
+    },
+    {
+     "type": "img",
+     "src": "img/tips.jpg",
+     "caption": "Tip column at the start photo (t \u2248 7\u201316 s). Claret circles = holes read as empty. train_06: B D G; test_D: A E H; train_05: all 8."
+    },
+    {
+     "type": "img",
+     "src": "img/dye.jpg",
+     "caption": "iPhone view of the dye well at the start and after the first dye draw. Normal 6-column runs keep 70\u201376% of the colour; test_A's well is empty (3%)."
+    }
+   ],
+   "order": 1
+  },
+  "twin": {
+   "title": "Twin reference",
+   "lead": "The twin's expectation for each checkpoint is built from the normal runs, and every measurement is scored as a z-score against it. With only three normal 6-column runs the spread is the weak point, so it is guarded three ways.",
+   "blocks": [
+    {
+     "type": "table",
+     "columns": [
+      "Guard",
+      "Why"
+     ],
+     "rows": [
+      [
+       "Leave-one-out: a normal run is never in its own reference",
+       "Otherwise every normal run looks perfectly normal"
+      ],
+      [
+       "Noise floor: each measure's spread is at least its family's median spread (rows share noise)",
+       "Two or three runs can agree by luck and give a tiny spread"
+      ],
+      [
+       "Exposure correction against bare deck",
+       "Without it, train_07 looked 10\u03c3 different at a point where no dye had moved: a fake low-water signal"
+      ],
+      [
+       "Pre-flight features use all 4 normal runs; plate features only the 6-column ones",
+       "The 12-column run has a different plate pattern"
+      ]
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Dye colour is not a concentration scale at this resolution: concentrated dye goes dark, so a low-water plate reads less coloured, not more. The watcher uses darkness as well as colour.",
+      "The dye well's colour at the start varies a lot between normal runs (train_01 is as pale as test_A), but the share of colour left 6 s after the first draw is steady (70\u201376% in the 6-column normal runs, 60% in the 12-column one). The dye's colour is learned from the dye well itself, so blue dye works as well as pink.",
+      "Wrong volumes are only visible through their effect on colour; the logs record what was commanded, not what moved."
+     ]
+    },
+    {
+     "type": "timeline",
+     "total": 320,
+     "phases": [
+      {
+       "name": "tip pick-up",
+       "t0": 9.6,
+       "t1": 21.4
+      },
+      {
+       "name": "water",
+       "t0": 21.4,
+       "t1": 55.1
+      },
+      {
+       "name": "dye",
+       "t0": 75.1,
+       "t1": 90.9
+      },
+      {
+       "name": "carry",
+       "t0": 90.9,
+       "t1": 163.9
+      },
+      {
+       "name": "copy",
+       "t0": 183.4,
+       "t1": 266.6
+      },
+      {
+       "name": "return",
+       "t0": 286.1,
+       "t1": 298.9
+      }
+     ],
+     "marks": [
+      {
+       "name": "pre-flight",
+       "t": 7
+      },
+      {
+       "name": "dye left",
+       "t": 92
+      },
+      {
+       "name": "03_dilution",
+       "t": 181
+      },
+      {
+       "name": "04_copy",
+       "t": 284
+      },
+      {
+       "name": "05_end",
+       "t": 316
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Checks the watcher runs, in time order: pre-flight deck (tips, plates, dye) at about 7 s, dye left in the trough about 25 s after the first dye draw, then the plates at each checkpoint photo."
+    }
+   ],
+   "order": 2
+  },
+  "separation": {
+   "title": "Separation report",
+   "lead": "Which measurements actually tell each fault apart from normal, and how early. This is what decided the watcher's rules.",
+   "blocks": [
+    {
+     "type": "table",
+     "columns": [
+      "Fault",
+      "Measurement",
+      "Checkpoint",
+      "t s",
+      "z",
+      "Worst normal |z|",
+      "Margin"
+     ],
+     "numeric": [
+      3,
+      4,
+      5,
+      6
+     ],
+     "rows": [
+      [
+       "low water",
+       "D3_rows[3]",
+       "05_end",
+       321,
+       -3.7,
+       0.8,
+       {
+        "v": 2.9,
+        "tone": "warn"
+       }
+      ],
+      [
+       "low water",
+       "D1_cols[3]",
+       "05_end",
+       321,
+       -4.0,
+       1.5,
+       {
+        "v": 2.5,
+        "tone": "warn"
+       }
+      ],
+      [
+       "low water",
+       "D1_cols[3]",
+       "03_dilution",
+       187,
+       -2.6,
+       0.2,
+       {
+        "v": 2.4,
+        "tone": "warn"
+       }
+      ],
+      [
+       "missing tips",
+       "D1_cols[3]",
+       "03_dilution",
+       185,
+       -5.4,
+       0.2,
+       {
+        "v": 5.2,
+        "tone": "good"
+       }
+      ],
+      [
+       "missing tips",
+       "D3_rows[2]",
+       "05_end",
+       319,
+       -6.6,
+       1.6,
+       {
+        "v": 5.0,
+        "tone": "good"
+       }
+      ],
+      [
+       "missing tips",
+       "D3_rows[4]",
+       "05_end",
+       319,
+       -6.1,
+       1.4,
+       {
+        "v": 4.7,
+        "tone": "good"
+       }
+      ],
+      [
+       "plates swapped",
+       "layout.D1",
+       "preflight",
+       7,
+       -32.2,
+       2.4,
+       {
+        "v": 29.8,
+        "tone": "good"
+       }
+      ],
+      [
+       "plates swapped",
+       "layout.D3",
+       "preflight",
+       7,
+       -18.7,
+       0.2,
+       {
+        "v": 18.5,
+        "tone": "good"
+       }
+      ],
+      [
+       "plates swapped",
+       "trough_dye_robot",
+       "preflight",
+       7,
+       -0.1,
+       4.8,
+       {
+        "v": -4.7,
+        "tone": "bad"
+       }
+      ],
+      [
+       "tip miss",
+       "dye_same_colour",
+       "preflight",
+       16,
+       -1.3,
+       0,
+       {
+        "v": 1.3,
+        "tone": "warn"
+       }
+      ],
+      [
+       "tip miss",
+       "layout.D3",
+       "preflight",
+       16,
+       -0.7,
+       0.2,
+       {
+        "v": 0.5,
+        "tone": "warn"
+       }
+      ],
+      [
+       "tip miss",
+       "trough_dye_iphone.area",
+       "preflight",
+       16,
+       -0.1,
+       0.3,
+       {
+        "v": -0.2,
+        "tone": "bad"
+       }
+      ]
+     ],
+     "caption": "Signal scorecard. Margin = how far the fault run sits beyond the worst held-out normal run. The tip-hole check is not here: empty and filled holes differ by about 9\u03c3, so it is a rule, not a z-score."
+    },
+    {
+     "type": "bars",
+     "threshold": null,
+     "rows": [
+      [
+       "preflight \u00b7 layout.D1",
+       32.16983742930678,
+       "good"
+      ],
+      [
+       "preflight \u00b7 layout.D3",
+       18.72695644395077,
+       "good"
+      ],
+      [
+       "preflight \u00b7 trough_dye_robot",
+       0.08959346917538152,
+       "bad"
+      ]
+     ],
+     "caption": "plates swapped: strongest measurements, |z| against normal. Teal = clears the worst held-out normal run by more than 3; amber = by less; claret = no better than normal noise."
+    },
+    {
+     "type": "bars",
+     "threshold": null,
+     "rows": [
+      [
+       "preflight \u00b7 dye_same_colour",
+       1.3333333333333333,
+       "warn"
+      ],
+      [
+       "preflight \u00b7 layout.D3",
+       0.7318619321696862,
+       "warn"
+      ],
+      [
+       "preflight \u00b7 trough_dye_iphone.area",
+       0.10376050164321217,
+       "bad"
+      ],
+      [
+       "preflight \u00b7 trough_dye_robot",
+       2.691661327877303,
+       "bad"
+      ],
+      [
+       "preflight \u00b7 layout.D1",
+       0.33334889038900456,
+       "bad"
+      ],
+      [
+       "preflight \u00b7 trough_dye_iphone.mean",
+       1.850015349366551,
+       "bad"
+      ]
+     ],
+     "caption": "tip miss: strongest measurements, |z| against normal. Teal = clears the worst held-out normal run by more than 3; amber = by less; claret = no better than normal noise."
+    },
+    {
+     "type": "bars",
+     "threshold": null,
+     "rows": [
+      [
+       "03_dilution \u00b7 D1_cols[3]",
+       5.42857755827143,
+       "good"
+      ],
+      [
+       "05_end \u00b7 D3_rows[2]",
+       6.5700279678360705,
+       "good"
+      ],
+      [
+       "05_end \u00b7 D3_rows[4]",
+       6.083940358236993,
+       "good"
+      ],
+      [
+       "03_dilution \u00b7 D1_rows[3]",
+       4.772911379255252,
+       "good"
+      ],
+      [
+       "03_dilution \u00b7 D1_rows[4]",
+       4.572385608336601,
+       "good"
+      ],
+      [
+       "05_end \u00b7 D3_rows[3]",
+       3.985608434697743,
+       "good"
+      ]
+     ],
+     "caption": "missing tips: strongest measurements, |z| against normal. Teal = clears the worst held-out normal run by more than 3; amber = by less; claret = no better than normal noise."
+    },
+    {
+     "type": "bars",
+     "threshold": null,
+     "rows": [
+      [
+       "05_end \u00b7 D3_rows[3]",
+       3.713805351909432,
+       "warn"
+      ],
+      [
+       "05_end \u00b7 D1_cols[3]",
+       4.010652138868679,
+       "warn"
+      ],
+      [
+       "03_dilution \u00b7 D1_cols[3]",
+       2.5996822941436992,
+       "warn"
+      ],
+      [
+       "05_end \u00b7 D3_rows[2]",
+       3.9524053785032045,
+       "warn"
+      ],
+      [
+       "05_end \u00b7 D1_rows[5]",
+       3.1204298841902403,
+       "warn"
+      ],
+      [
+       "01_water \u00b7 D3_dark_total",
+       3.001913011074066,
+       "warn"
+      ]
+     ],
+     "caption": "low water: strongest measurements, |z| against normal. Teal = clears the worst held-out normal run by more than 3; amber = by less; claret = no better than normal noise."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Plates swapped: separates hugely at 7 s (deck similarity z \u221232).",
+      "Missing tips and tip miss: the tip holes decide it at pre-flight; the plate rows confirm it later (z \u221213).",
+      "Low water: nothing separates early. The best single measures clear normal noise by only 2\u20134\u03c3, at the end of the run, and single wells are noisy. The watcher therefore averages a few whole-plate colour measures and only reaches Warn.",
+      "Low dye and prefilled wells have no train example; their checks come from the twin (dye drawn vs expected; one row short with the rest normal)."
+     ]
+    }
+   ],
+   "order": 3
+  },
+  "watcher": {
+   "title": "Watcher and certainty",
+   "lead": "Each check adds evidence (log-odds) to one fault; within an evidence family only the strongest piece counts, so one signal seen at two checkpoints is not double-counted. Start: P = 0.12 per fault.",
+   "blocks": [
+    {
+     "type": "table",
+     "columns": [
+      "Tier",
+      "Certainty",
+      "What happens",
+      "Counts as alarm"
+     ],
+     "rows": [
+      [
+       {
+        "v": "Watch",
+        "tone": "muted"
+       },
+       "below 0.6",
+       "logged only",
+       "no"
+      ],
+      [
+       {
+        "v": "Warn",
+        "tone": "warn"
+       },
+       "0.6 \u2013 0.9",
+       "fault named in the hand-in, shown to the host with evidence",
+       "no"
+      ],
+      [
+       {
+        "v": "Alarm",
+        "tone": "bad"
+       },
+       "0.9 and up, or a robot error",
+       "alarm time set, action proposed to the host",
+       "yes"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Check",
+      "When",
+      "Evidence for"
+     ],
+     "rows": [
+      [
+       "Robot step failed (error 3003)",
+       "as it happens",
+       "tip miss (hard fact)"
+      ],
+      [
+       "Tip holes empty in the tip column",
+       "pre-flight ~7 s",
+       "all 8: tip miss; 1\u20137: missing tips + which rows"
+      ],
+      [
+       "Deck slots D1/D3 unlike the normal deck",
+       "pre-flight",
+       "plates swapped"
+      ],
+      [
+       "Dye well colour at start",
+       "pre-flight",
+       "low dye (weak: normal runs vary)"
+      ],
+      [
+       "Share of dye left after the first draw",
+       "~92 s (6 s after the draw)",
+       "low dye (strong)"
+      ],
+      [
+       "One plate row short of colour, rest normal",
+       "03_dilution / 04_copy / 05_end",
+       "prefilled wells + the two weakest wells"
+      ],
+      [
+       "Whole plate short of colour, tips and dye fine",
+       "03_dilution / 04_copy / 05_end",
+       "low water"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Fault caught",
+      "Before the dye goes in",
+      "After"
+     ],
+     "rows": [
+      [
+       "tip miss",
+       "retry on the next full column",
+       "retry"
+      ],
+      [
+       "missing tips",
+       "pause: swap to a full column",
+       "call a human"
+      ],
+      [
+       "plates swapped",
+       "pause: swap them back",
+       "call a human"
+      ],
+      [
+       "low water",
+       "pause: top up trough 2 (before ~75 s)",
+       "call a human"
+      ],
+      [
+       "low dye",
+       "pause: top up trough 1 (before ~91 s)",
+       "call a human"
+      ],
+      [
+       "prefilled wells",
+       "pause: fresh plate",
+       "call a human"
+      ]
+     ],
+     "caption": "Respond: pause while nothing is spoiled, call a human once the plate is already wrong."
+    }
+   ],
+   "order": 4
+  },
+  "scorecard": {
+   "title": "Training scorecard",
+   "lead": "38 of 40 points on the 8 train runs. Every fault is named correctly and no normal run alarms; the highest any fault reached on a normal run was 0.54.",
+   "blocks": [
+    {
+     "type": "table",
+     "columns": [
+      "Run",
+      "Truth",
+      "Called",
+      "Tier",
+      "Certainty",
+      "Detail truth / called",
+      "Alarm s",
+      "Fault s",
+      "Earliest warn s",
+      "Action",
+      "Points",
+      "Peak normal-run P"
+     ],
+     "numeric": [
+      4,
+      6,
+      7,
+      8,
+      10,
+      11
+     ],
+     "rows": [
+      [
+       "train_01_normal_12col",
+       "normal",
+       {
+        "v": "normal",
+        "tone": "good"
+       },
+       {
+        "v": "watch",
+        "tone": "muted"
+       },
+       "0.46",
+       "",
+       "",
+       "",
+       "",
+       "none",
+       {
+        "v": 5,
+        "tone": "good"
+       },
+       "0.54"
+      ],
+      [
+       "train_02_normal",
+       "normal",
+       {
+        "v": "normal",
+        "tone": "good"
+       },
+       {
+        "v": "watch",
+        "tone": "muted"
+       },
+       "0.88",
+       "",
+       "",
+       "",
+       "",
+       "none",
+       {
+        "v": 5,
+        "tone": "good"
+       },
+       "0.12"
+      ],
+      [
+       "train_03_normal",
+       "normal",
+       {
+        "v": "normal",
+        "tone": "good"
+       },
+       {
+        "v": "watch",
+        "tone": "muted"
+       },
+       "0.88",
+       "",
+       "",
+       "",
+       "",
+       "none",
+       {
+        "v": 5,
+        "tone": "good"
+       },
+       "0.12"
+      ],
+      [
+       "train_04_normal",
+       "normal",
+       {
+        "v": "normal",
+        "tone": "good"
+       },
+       {
+        "v": "watch",
+        "tone": "muted"
+       },
+       "0.76",
+       "",
+       "",
+       "",
+       "",
+       "none",
+       {
+        "v": 5,
+        "tone": "good"
+       },
+       "0.24"
+      ],
+      [
+       "train_05_tip_miss",
+       "tip miss",
+       {
+        "v": "tip miss",
+        "tone": "good"
+       },
+       {
+        "v": "alarm",
+        "tone": "bad"
+       },
+       "1.00",
+       "",
+       15.6,
+       15.6,
+       15.6,
+       "retry",
+       {
+        "v": 5,
+        "tone": "good"
+       },
+       "1.00"
+      ],
+      [
+       "train_06_missing_tips",
+       "missing tips",
+       {
+        "v": "missing tips",
+        "tone": "good"
+       },
+       {
+        "v": "alarm",
+        "tone": "bad"
+       },
+       "1.00",
+       "B D G / B D G",
+       10.2,
+       10.2,
+       10.2,
+       "pause",
+       {
+        "v": 5,
+        "tone": "good"
+       },
+       "1.00"
+      ],
+      [
+       "train_07_low_water",
+       "low water",
+       {
+        "v": "low water",
+        "tone": "good"
+       },
+       {
+        "v": "warn",
+        "tone": "warn"
+       },
+       "0.66",
+       "",
+       "",
+       24.3,
+       321.5,
+       "none",
+       {
+        "v": 3,
+        "tone": "warn"
+       },
+       "0.66"
+      ],
+      [
+       "train_08_plates_swapped",
+       "plates swapped",
+       {
+        "v": "plates swapped",
+        "tone": "good"
+       },
+       {
+        "v": "alarm",
+        "tone": "bad"
+       },
+       "1.00",
+       "",
+       7.0,
+       0.0,
+       7.0,
+       "pause",
+       {
+        "v": 5,
+        "tone": "good"
+       },
+       "1.00"
+      ]
+     ],
+     "caption": "Saved as report/scorecards/2026-12-05_train_v1.csv. Fault s = when the robot first meets the fault in the twin's plan; an alarm before it counts as caught early."
+    },
+    {
+     "type": "lines",
+     "xmax": 330,
+     "series": [
+      {
+       "name": "01 12col (normal, highest fault)",
+       "points": [
+        [
+         12.636,
+         0.119
+        ],
+        [
+         168.431,
+         0.119
+        ],
+        [
+         184.71,
+         0.54
+        ],
+        [
+         330,
+         0.54
+        ],
+        [
+         330,
+         0.54
+        ],
+        [
+         330,
+         0.54
+        ]
+       ]
+      },
+      {
+       "name": "02 (normal, highest fault)",
+       "points": [
+        [
+         9.584,
+         0.119
+        ],
+        [
+         75.044,
+         0.119
+        ],
+        [
+         91.287,
+         0.119
+        ],
+        [
+         183.384,
+         0.119
+        ],
+        [
+         286.066,
+         0.119
+        ],
+        [
+         318.805,
+         0.119
+        ]
+       ]
+      },
+      {
+       "name": "03 (normal, highest fault)",
+       "points": [
+        [
+         10.524,
+         0.119
+        ],
+        [
+         75.72,
+         0.119
+        ],
+        [
+         92.212,
+         0.119
+        ],
+        [
+         185.389,
+         0.119
+        ],
+        [
+         286.712,
+         0.119
+        ],
+        [
+         318.708,
+         0.119
+        ]
+       ]
+      },
+      {
+       "name": "04 (normal, highest fault)",
+       "points": [
+        [
+         11.494,
+         0.119
+        ],
+        [
+         76.89,
+         0.119
+        ],
+        [
+         93.384,
+         0.119
+        ],
+        [
+         185.606,
+         0.242
+        ],
+        [
+         287.228,
+         0.242
+        ],
+        [
+         319.39,
+         0.242
+        ]
+       ]
+      },
+      {
+       "name": "05_tip_miss \u2192 P(tip miss)",
+       "points": [
+        [
+         15.557,
+         0.982
+        ],
+        [
+         15.578,
+         1.0
+        ]
+       ]
+      },
+      {
+       "name": "06_missing_tips \u2192 P(missing tips)",
+       "points": [
+        [
+         10.205,
+         0.989
+        ],
+        [
+         75.593,
+         0.989
+        ],
+        [
+         91.855,
+         0.989
+        ],
+        [
+         185.222,
+         0.999
+        ],
+        [
+         287.51,
+         0.999
+        ],
+        [
+         319.089,
+         0.999
+        ]
+       ]
+      },
+      {
+       "name": "07_low_water \u2192 P(low water)",
+       "points": [
+        [
+         12.592,
+         0.119
+        ],
+        [
+         78.211,
+         0.119
+        ],
+        [
+         94.601,
+         0.119
+        ],
+        [
+         186.559,
+         0.37
+        ],
+        [
+         289.158,
+         0.37
+        ],
+        [
+         321.455,
+         0.659
+        ]
+       ]
+      },
+      {
+       "name": "08_plates_swapped \u2192 P(plates swapped)",
+       "points": [
+        [
+         7.0,
+         0.998
+        ]
+       ]
+      }
+     ],
+     "caption": "Certainty over run time on each train run. Fault runs show P(true fault); normal runs show the highest P of any fault. Missing tips, tip miss and swapped plates cross Alarm before the robot reaches them; low water only reaches Warn, at the end."
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Certainty band",
+      "Runs",
+      "Called correctly",
+      "Rate"
+     ],
+     "numeric": [
+      1,
+      2,
+      3
+     ],
+     "rows": [
+      [
+       "alarm (\u22650.9)",
+       3,
+       3,
+       "100%"
+      ],
+      [
+       "warn (0.6\u20130.9)",
+       1,
+       1,
+       "100%"
+      ],
+      [
+       "watch / normal",
+       4,
+       4,
+       "100%"
+      ]
+     ],
+     "caption": "Calibration on the train runs. Only 8 runs, and the rules were designed while looking at them, so this is an optimistic check, not proof."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Lost points: low water is named but never alarmed (no timing or action point). Catching it early needs a view of trough 2's level during the water draw (~22\u201355 s); neither camera resolves clear water in a clear trough well enough yet.",
+      "Margins are thin where they matter: train_07 reaches only 0.66 (Warn starts at 0.60), and the 12-column run cannot be checked on the plates (no 12-column reference).",
+      "Proposed next improvements, from this round: (1) a side-on iPhone crop of trough 2 during the water draw, (2) more normal runs to tighten the spread (each one narrows every threshold), (3) synthetic low-dye and prefilled frames to test those rules, which have no real example."
+     ]
+    }
+   ],
+   "order": 5
+  },
+  "test": {
+   "title": "Test calls",
+   "lead": "The watcher, frozen after the training round, run on the four unlabelled test runs. Hand-in written to pack/watcher_runs.csv (rename to <team>_runs.csv).",
+   "blocks": [
+    {
+     "type": "table",
+     "columns": [
+      "Run",
+      "Called",
+      "Detail",
+      "Tier",
+      "Certainty",
+      "Alarm s",
+      "Action",
+      "Baseline starter said"
+     ],
+     "numeric": [
+      4,
+      5
+     ],
+     "rows": [
+      [
+       "test_A",
+       {
+        "v": "low dye",
+        "tone": "bad"
+       },
+       "",
+       {
+        "v": "alarm",
+        "tone": "bad"
+       },
+       "0.99",
+       92.0,
+       "call_human",
+       "other \u00b7 pause"
+      ],
+      [
+       "test_B",
+       {
+        "v": "normal",
+        "tone": "muted"
+       },
+       "",
+       {
+        "v": "watch",
+        "tone": "muted"
+       },
+       "0.12 (highest fault)",
+       "",
+       "none",
+       "other \u00b7 pause"
+      ],
+      [
+       "test_C",
+       {
+        "v": "low water",
+        "tone": "bad"
+       },
+       "",
+       {
+        "v": "warn",
+        "tone": "warn"
+       },
+       "0.77",
+       "",
+       "none",
+       "other \u00b7 pause"
+      ],
+      [
+       "test_D",
+       {
+        "v": "missing tips",
+        "tone": "bad"
+       },
+       "A E H",
+       {
+        "v": "alarm",
+        "tone": "bad"
+       },
+       "1.00",
+       10.9,
+       "pause",
+       "other \u00b7 pause"
+      ]
+     ],
+     "caption": "The baseline starter alarms on every test run at the very end and names each one 'other'."
+    },
+    {
+     "type": "lines",
+     "xmax": 330,
+     "series": [
+      {
+       "name": "test_A \u2192 P(low dye)",
+       "points": [
+        [
+         10.752,
+         0.091
+        ],
+        [
+         75.323,
+         0.091
+        ],
+        [
+         92.008,
+         0.901
+        ],
+        [
+         184.53,
+         0.985
+        ],
+        [
+         286.805,
+         0.985
+        ],
+        [
+         318.918,
+         0.995
+        ]
+       ]
+      },
+      {
+       "name": "test_B \u2192 P(tip miss)",
+       "points": [
+        [
+         11.682,
+         0.119
+        ],
+        [
+         77.221,
+         0.119
+        ],
+        [
+         93.78,
+         0.119
+        ],
+        [
+         186.934,
+         0.119
+        ],
+        [
+         288.699,
+         0.119
+        ],
+        [
+         320.835,
+         0.119
+        ]
+       ]
+      },
+      {
+       "name": "test_C \u2192 P(low water)",
+       "points": [
+        [
+         9.464,
+         0.119
+        ],
+        [
+         75.195,
+         0.119
+        ],
+        [
+         91.373,
+         0.119
+        ],
+        [
+         182.973,
+         0.119
+        ],
+        [
+         285.147,
+         0.312
+        ],
+        [
+         316.941,
+         0.767
+        ]
+       ]
+      },
+      {
+       "name": "test_D \u2192 P(missing tips)",
+       "points": [
+        [
+         10.859,
+         0.958
+        ],
+        [
+         76.458,
+         0.958
+        ],
+        [
+         93.012,
+         0.958
+        ],
+        [
+         186.668,
+         0.993
+        ],
+        [
+         288.571,
+         0.993
+        ],
+        [
+         320.394,
+         0.998
+        ]
+       ]
+      }
+     ],
+     "caption": "Certainty over run time for each test run's leading fault."
+    },
+    {
+     "type": "list",
+     "items": [
+      "test_A: dye left in the trough after the first draw: 3% (z -9.3) (t 92 s, +4.5 for low dye); D3 plate at 05_end: colour deficit z -2.8; rows below normal B D G (worst z -5.3) (consistent with the fault already found) (t 319 s, +3.0 for low dye)",
+      "test_B: no check moved off normal",
+      "test_C: D3 plate at 05_end: colour deficit z -2.6; rows below normal C D (worst z -4.8): the whole plate is short of colour; tips and dye supply checked out, so most likely too little water (t 317 s, +3.2 for low water)",
+      "test_D: 3 of 8 tips missing in the tip column (rows A E H) (t 11 s, +5.1 for missing tips); D3 plate at 05_end: colour deficit z -3.1; rows below normal A E F (worst z -4.9) (consistent with the fault already found) (t 320 s, +3.0 for missing tips)"
+     ]
+    },
+    {
+     "type": "img",
+     "src": "img/plates_test.jpg",
+     "caption": "End photos of the test runs (deep-well plate left, clear plate right in each tile)."
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Open case",
+      "What we see",
+      "Why the watcher stays quiet"
+     ],
+     "rows": [
+      [
+       "test_B",
+       "A dip in clear-plate row B at the end: z \u22123.1 with row noise pooled across the plate, about \u22126 if each row gets its own (tiny) spread, and \u22124 on the baseline's band. Overall colour only slightly low (z \u22120.8). More dye left in the trough after the first draw than normal 6-column runs (80% vs 70\u201376%).",
+       "With pooled noise the dip is inside what three normal runs can rule out, so it stays at Watch. The dye-left reading may just mean the trough started fuller (its start reading, 27, is above the normal 6-column runs' 19\u201324). If it is prefilled wells, the weakest wells are G3 (z \u22125.6) and B2 (z \u22124.1), but at about 6\u00d76 px per well that is low certainty. Shown to the host, not alarmed."
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The live round runs through watcher/live_watch.py: see the Live round section below."
+    }
+   ],
+   "order": 6
+  },
+  "live": {
+   "title": "Live round",
+   "lead": "The three feeds (robot camera stream, iPhone, robot log) are turned into the same events the watcher saw in training, at the moment it could first have them. Every recorded run was replayed through this live path, step by step, with no look-ahead.",
+   "blocks": [
+    {
+     "type": "table",
+     "columns": [
+      "Input",
+      "How it is read",
+      "What it gives"
+     ],
+     "rows": [
+      [
+       "Robot log: HTTP API (best)",
+       "Polls /runs/{id}/commands on port 31950",
+       "Steps with wells and volumes, failures with error codes, the checkpoint photos if the robot keeps them, and the only way to pause"
+      ],
+      [
+       "Robot log: motion log",
+       "Parses robot_moves.log as it grows; checked against steps.csv on all 11 runs",
+       "Same steps (82 of 85 matched; the rest are end-of-run labels). Comments are blank, so the sync comment and photo names come from the protocol's order"
+      ],
+      [
+       "Robot camera stream",
+       "Any OpenCV source; frames warped into the photo's coordinates (match r = 0.985)",
+       "Deck view for the pre-flight checks and the plates. It runs 2.7\u20134.5 s behind the log, measured from the flashes in every run"
+      ],
+      [
+       "iPhone",
+       "Any OpenCV source, aligned to the reference view each time",
+       "Dye-well level at the start and 6 s after the first draw"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Run",
+      "Truth",
+      "Stream + step log",
+      "Stream + robot photos",
+      "Stream + motion log",
+      "Photo path (training)"
+     ],
+     "rows": [
+      [
+       "train_01_normal_12col",
+       "normal",
+       {
+        "v": "normal (watch: low dye 0.54)",
+        "tone": "muted"
+       },
+       {
+        "v": "normal (watch: low dye 0.54)",
+        "tone": "muted"
+       },
+       {
+        "v": "normal (watch: low dye 0.54)",
+        "tone": "muted"
+       },
+       "normal"
+      ],
+      [
+       "train_02_normal",
+       "normal",
+       {
+        "v": "normal (watch: low water 0.27)",
+        "tone": "muted"
+       },
+       {
+        "v": "normal",
+        "tone": "muted"
+       },
+       {
+        "v": "normal (watch: low water 0.27)",
+        "tone": "muted"
+       },
+       "normal"
+      ],
+      [
+       "train_03_normal",
+       "normal",
+       {
+        "v": "normal",
+        "tone": "muted"
+       },
+       {
+        "v": "normal",
+        "tone": "muted"
+       },
+       {
+        "v": "normal",
+        "tone": "muted"
+       },
+       "normal"
+      ],
+      [
+       "train_04_normal",
+       "normal",
+       {
+        "v": "normal",
+        "tone": "muted"
+       },
+       {
+        "v": "normal (watch: low water 0.24)",
+        "tone": "muted"
+       },
+       {
+        "v": "normal",
+        "tone": "muted"
+       },
+       "normal"
+      ],
+      [
+       "train_05_tip_miss",
+       "tip miss",
+       {
+        "v": "tip miss \u00b7 13 s \u00b7 retry",
+        "tone": "bad"
+       },
+       {
+        "v": "tip miss \u00b7 13 s \u00b7 retry",
+        "tone": "bad"
+       },
+       {
+        "v": "tip miss \u00b7 14 s \u00b7 retry",
+        "tone": "bad"
+       },
+       "tip miss \u00b7 16 s"
+      ],
+      [
+       "train_06_missing_tips",
+       "missing tips",
+       {
+        "v": "missing tips B D G \u00b7 7 s \u00b7 pause",
+        "tone": "bad"
+       },
+       {
+        "v": "missing tips B D G \u00b7 7 s \u00b7 pause",
+        "tone": "bad"
+       },
+       {
+        "v": "missing tips B D G \u00b7 9 s \u00b7 pause",
+        "tone": "bad"
+       },
+       "missing tips \u00b7 10 s"
+      ],
+      [
+       "train_07_low_water",
+       "low water",
+       {
+        "v": "normal",
+        "tone": "muted"
+       },
+       {
+        "v": "low water \u00b7 warn",
+        "tone": "warn"
+       },
+       {
+        "v": "normal",
+        "tone": "muted"
+       },
+       "low water \u00b7 warn"
+      ],
+      [
+       "test_A",
+       "unlabelled",
+       {
+        "v": "low dye \u00b7 92 s \u00b7 call_human",
+        "tone": "bad"
+       },
+       {
+        "v": "low dye \u00b7 92 s \u00b7 call_human",
+        "tone": "bad"
+       },
+       {
+        "v": "low dye \u00b7 91 s \u00b7 call_human",
+        "tone": "bad"
+       },
+       "low dye \u00b7 92 s"
+      ],
+      [
+       "test_B",
+       "unlabelled",
+       {
+        "v": "normal",
+        "tone": "muted"
+       },
+       {
+        "v": "normal",
+        "tone": "muted"
+       },
+       {
+        "v": "normal",
+        "tone": "muted"
+       },
+       "normal"
+      ],
+      [
+       "test_C",
+       "unlabelled",
+       {
+        "v": "normal (watch: low water 0.27)",
+        "tone": "muted"
+       },
+       {
+        "v": "low water \u00b7 warn",
+        "tone": "warn"
+       },
+       {
+        "v": "normal (watch: low water 0.27)",
+        "tone": "muted"
+       },
+       "low water \u00b7 warn"
+      ],
+      [
+       "test_D",
+       "unlabelled",
+       {
+        "v": "missing tips A E H \u00b7 8 s \u00b7 pause",
+        "tone": "bad"
+       },
+       {
+        "v": "missing tips A E H \u00b7 8 s \u00b7 pause",
+        "tone": "bad"
+       },
+       {
+        "v": "missing tips A E H \u00b7 9 s \u00b7 pause",
+        "tone": "bad"
+       },
+       "missing tips \u00b7 11 s"
+      ]
+     ],
+     "caption": "Each run judged against the others only (leave-one-out). Times are alarm times in run seconds."
+    },
+    {
+     "type": "list",
+     "items": [
+      "No false alarms in any mode. Tip miss, missing tips (with the right rows) and low dye alarm exactly as in training. Tip faults alarm 2\u20133 s earlier, because the stream shows the deck just before the start photo is taken.",
+      "Low water depends on the robot's photos. The stream is too coarse for colour amounts: one normal run reads +13.7 z at the copy step, and the stream drops out before the end photo in 3 of 11 runs. So stream-only colour-amount evidence is capped at Watch. With the photos (fetched over the HTTP API) the live path matches training: train_07 and test_C at Warn.",
+      "Blue dye: the dye's colour is learned from the dye well at the start, and the low-dye check is a ratio within the run, so it works for any colour. Colour-amount checks were calibrated on pink, so with blue they stay at Watch until a normal blue run is added to the reference. Tested by replaying runs flagged as a different colour: tip and dye alarms unchanged, low water capped at Watch.",
+      "When the arm or a hand covers the deck, or the stream drops out, the check is skipped and the reason is shown to the host. It is never counted as a fault.",
+      "Actions are dry-run by default. With --allow-actions the host is asked before each pause; only pause is ever sent to the robot. Retry, skip and call-human are shown to the host as the recommendation."
+     ]
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Before the round",
+      "Command"
+     ],
+     "rows": [
+      [
+       "Replay a recorded run through the live path",
+       "python3 watcher/live_watch.py --replay test_A"
+      ],
+      [
+       "Live: robot API + both cameras",
+       "python3 watcher/live_watch.py --robot-host <robot IP> --robot-stream <stream URL> --iphone <URL or device>"
+      ],
+      [
+       "Live: motion log only",
+       "python3 watcher/live_watch.py --log robot_moves.log --robot-stream <URL> --iphone <URL> --tip-column <n>"
+      ],
+      [
+       "Dry-connect check",
+       "Run with the feeds before the protocol starts: it prints frame sizes against the recordings (robot 960\u00d7540, iPhone 960\u00d7720)"
+      ]
+     ]
+    }
+   ],
+   "order": 7
+  }
+ },
+ "log": [
+  {
+   "t": "05 Dec 16:33",
+   "msg": "Live round adapters built and validated on all recorded runs."
+  },
+  {
+   "t": "05 Dec 16:33",
+   "msg": "Live round adapters built and validated on all recorded runs."
+  },
+  {
+   "t": "05 Dec 16:33",
+   "msg": "Test calls written: watcher_runs.csv."
+  },
+  {
+   "t": "05 Dec 16:32",
+   "msg": "Training scorecard: 38/40, no false alarms on normal runs."
+  },
+  {
+   "t": "05 Dec 16:32",
+   "msg": "Watcher built: evidence families, three tiers, time-aware actions."
+  },
+  {
+   "t": "05 Dec 16:32",
+   "msg": "Separation report: plates/tips separate at pre-flight, low water only weakly at the end."
+  },
+  {
+   "t": "05 Dec 16:32",
+   "msg": "Twin reference built: leave-one-out, noise floors and exposure correction."
+  },
+  {
+   "t": "05 Dec 16:32",
+   "msg": "Camera regions mapped from the data; robot camera confirmed fixed across runs."
+  },
+  {
+   "t": "05 Dec 16:12",
+   "msg": "Test calls written: watcher_runs.csv."
+  },
+  {
+   "t": "05 Dec 16:12",
+   "msg": "Training scorecard: 38/40, no false alarms on normal runs."
+  },
+  {
+   "t": "05 Dec 16:12",
+   "msg": "Watcher built: evidence families, three tiers, time-aware actions."
+  },
+  {
+   "t": "05 Dec 16:12",
+   "msg": "Separation report: plates/tips separate at pre-flight, low water only weakly at the end."
+  },
+  {
+   "t": "05 Dec 16:12",
+   "msg": "Twin reference built: leave-one-out, noise floors and exposure correction."
+  },
+  {
+   "t": "05 Dec 16:12",
+   "msg": "Camera regions mapped from the data; robot camera confirmed fixed across runs."
+  },
+  {
+   "t": "05 Dec 16:12",
+   "msg": "Test calls written: watcher_runs.csv."
+  },
+  {
+   "t": "05 Dec 16:11",
+   "msg": "Test calls written: watcher_runs.csv."
+  },
+  {
+   "t": "05 Dec 16:11",
+   "msg": "Training scorecard: 38/40, no false alarms on normal runs."
+  },
+  {
+   "t": "05 Dec 16:11",
+   "msg": "Watcher built: evidence families, three tiers, time-aware actions."
+  },
+  {
+   "t": "05 Dec 16:11",
+   "msg": "Separation report: plates/tips separate at pre-flight, low water only weakly at the end."
+  },
+  {
+   "t": "05 Dec 16:11",
+   "msg": "Twin reference built: leave-one-out, noise floors and exposure correction."
+  },
+  {
+   "t": "05 Dec 16:11",
+   "msg": "Camera regions mapped from the data; robot camera confirmed fixed across runs."
+  },
+  {
+   "t": "05 Dec 16:09",
+   "msg": "Training scorecard: 38/40, no false alarms on normal runs."
+  },
+  {
+   "t": "05 Dec 16:09",
+   "msg": "Watcher built: evidence families, three tiers, time-aware actions."
+  },
+  {
+   "t": "05 Dec 16:09",
+   "msg": "Separation report: plates/tips separate at pre-flight, low water only weakly at the end."
+  },
+  {
+   "t": "05 Dec 16:09",
+   "msg": "Twin reference built: leave-one-out, noise floors and exposure correction."
+  },
+  {
+   "t": "05 Dec 16:09",
+   "msg": "Camera regions mapped from the data; robot camera confirmed fixed across runs."
+  },
+  {
+   "t": "05 Dec 16:09",
+   "msg": "Separation report: plates/tips separate at pre-flight, low water only weakly at the end."
+  },
+  {
+   "t": "05 Dec 16:09",
+   "msg": "Twin reference built: leave-one-out, noise floors and exposure correction."
+  },
+  {
+   "t": "05 Dec 16:09",
+   "msg": "Camera regions mapped from the data; robot camera confirmed fixed across runs."
+  },
+  {
+   "t": "05 Dec 15:57",
+   "msg": "Setup: environment checked, 12 runs inventoried, normal timeline extracted."
+  }
+ ]
+}

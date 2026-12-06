@@ -1,0 +1,31 @@
+{
+ "name": "train_07_low_water",
+ "columns": 6,
+ "tip_column_used": 10,
+ "run_status": "succeeded",
+ "time_zero": "every t_s in this folder is seconds after the run was started (play)",
+ "iphone_video_starts_at_s": -2.15,
+ "robot_video_parts": [
+  {
+   "file": "video_robot_1.mp4",
+   "starts_at_s": 6.42
+  },
+  {
+   "file": "video_robot_2.mp4",
+   "starts_at_s": 16.5
+  },
+  {
+   "file": "video_robot_3.mp4",
+   "starts_at_s": 82.43
+  },
+  {
+   "file": "video_robot_4.mp4",
+   "starts_at_s": 190.63
+  }
+ ],
+ "label": {
+  "fault": "low_water",
+  "detail": "",
+  "note": "only 3 mL water in trough 2 instead of 11 mL; columns 2-6 stay too dark"
+ }
+}

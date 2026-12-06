@@ -1,0 +1,214 @@
+[
+ {
+  "run": "train_01_normal_12col",
+  "truth": "",
+  "live_fault": "normal",
+  "live_detail": "",
+  "live_tier": "watch",
+  "live_P": 0.54,
+  "live_top": "low_dye",
+  "live_alarm_s": null,
+  "live_action": "none",
+  "photo_fault": "normal",
+  "photo_tier": "watch",
+  "photo_alarm_s": null,
+  "photo_action": "none",
+  "notes": [
+   "robot lag +2.7 s (from the flashes)",
+   "iphone lag +0.0 s (from the flashes)"
+  ]
+ },
+ {
+  "run": "train_02_normal",
+  "truth": "",
+  "live_fault": "normal",
+  "live_detail": "",
+  "live_tier": "watch",
+  "live_P": 0.27,
+  "live_top": "low_water",
+  "live_alarm_s": null,
+  "live_action": "none",
+  "photo_fault": "normal",
+  "photo_tier": "watch",
+  "photo_alarm_s": null,
+  "photo_action": "none",
+  "notes": [
+   "robot lag +4.5 s (from the flashes)",
+   "iphone lag +0.0 s (from the flashes)"
+  ]
+ },
+ {
+  "run": "train_03_normal",
+  "truth": "",
+  "live_fault": "normal",
+  "live_detail": "",
+  "live_tier": "watch",
+  "live_P": 0.12,
+  "live_top": "tip_miss",
+  "live_alarm_s": null,
+  "live_action": "none",
+  "photo_fault": "normal",
+  "photo_tier": "watch",
+  "photo_alarm_s": null,
+  "photo_action": "none",
+  "notes": [
+   "robot lag +3.6 s (from the flashes)",
+   "iphone lag +0.0 s (from the flashes)",
+   "05_end: check skipped, robot stream had no frames"
+  ]
+ },
+ {
+  "run": "train_04_normal",
+  "truth": "",
+  "live_fault": "normal",
+  "live_detail": "",
+  "live_tier": "watch",
+  "live_P": 0.12,
+  "live_top": "tip_miss",
+  "live_alarm_s": null,
+  "live_action": "none",
+  "photo_fault": "normal",
+  "photo_tier": "watch",
+  "photo_alarm_s": null,
+  "photo_action": "none",
+  "notes": [
+   "robot lag +4.5 s (from the flashes)",
+   "iphone lag +0.0 s (from the flashes)"
+  ]
+ },
+ {
+  "run": "train_05_tip_miss",
+  "truth": "",
+  "live_fault": "tip_miss",
+  "live_detail": "",
+  "live_tier": "alarm",
+  "live_P": 1.0,
+  "live_top": "tip_miss",
+  "live_alarm_s": 12.9,
+  "live_action": "retry",
+  "photo_fault": "tip_miss",
+  "photo_tier": "alarm",
+  "photo_alarm_s": 15.557,
+  "photo_action": "retry",
+  "notes": [
+   "robot lag +3.6 s (from the flashes)",
+   "iphone lag +0.1 s (from the flashes)"
+  ]
+ },
+ {
+  "run": "train_06_missing_tips",
+  "truth": "",
+  "live_fault": "missing_tips",
+  "live_detail": "B D G",
+  "live_tier": "alarm",
+  "live_P": 1.0,
+  "live_top": "missing_tips",
+  "live_alarm_s": 7.27,
+  "live_action": "pause",
+  "photo_fault": "missing_tips",
+  "photo_tier": "alarm",
+  "photo_alarm_s": 10.205,
+  "photo_action": "pause",
+  "notes": [
+   "robot lag +3.5 s (from the flashes)",
+   "iphone lag +0.0 s (from the flashes)"
+  ]
+ },
+ {
+  "run": "train_07_low_water",
+  "truth": "",
+  "live_fault": "normal",
+  "live_detail": "",
+  "live_tier": "watch",
+  "live_P": 0.12,
+  "live_top": "tip_miss",
+  "live_alarm_s": null,
+  "live_action": "none",
+  "photo_fault": "low_water",
+  "photo_tier": "warn",
+  "photo_alarm_s": null,
+  "photo_action": "none",
+  "notes": [
+   "robot lag +4.5 s (from the flashes)",
+   "iphone lag +0.0 s (from the flashes)"
+  ]
+ },
+ {
+  "run": "test_A",
+  "truth": "",
+  "live_fault": "low_dye",
+  "live_detail": "",
+  "live_tier": "alarm",
+  "live_P": 0.99,
+  "live_top": "low_dye",
+  "live_alarm_s": 92.01,
+  "live_action": "call_human",
+  "photo_fault": "low_dye",
+  "photo_tier": "alarm",
+  "photo_alarm_s": 92.008,
+  "photo_action": "call_human",
+  "notes": [
+   "robot lag +2.8 s (from the flashes)",
+   "iphone lag +0.1 s (from the flashes)"
+  ]
+ },
+ {
+  "run": "test_B",
+  "truth": "",
+  "live_fault": "normal",
+  "live_detail": "",
+  "live_tier": "watch",
+  "live_P": 0.12,
+  "live_top": "tip_miss",
+  "live_alarm_s": null,
+  "live_action": "none",
+  "photo_fault": "normal",
+  "photo_tier": "watch",
+  "photo_alarm_s": null,
+  "photo_action": "none",
+  "notes": [
+   "robot lag +3.6 s (from the flashes)",
+   "iphone lag +0.1 s (from the flashes)",
+   "05_end: check skipped, robot stream had no frames"
+  ]
+ },
+ {
+  "run": "test_C",
+  "truth": "",
+  "live_fault": "normal",
+  "live_detail": "",
+  "live_tier": "watch",
+  "live_P": 0.27,
+  "live_top": "low_water",
+  "live_alarm_s": null,
+  "live_action": "none",
+  "photo_fault": "low_water",
+  "photo_tier": "warn",
+  "photo_alarm_s": null,
+  "photo_action": "none",
+  "notes": [
+   "robot lag +3.5 s (from the flashes)",
+   "iphone lag -0.0 s (from the flashes)",
+   "05_end: check skipped, robot stream had no frames"
+  ]
+ },
+ {
+  "run": "test_D",
+  "truth": "",
+  "live_fault": "missing_tips",
+  "live_detail": "A E H",
+  "live_tier": "alarm",
+  "live_P": 1.0,
+  "live_top": "missing_tips",
+  "live_alarm_s": 8.16,
+  "live_action": "pause",
+  "photo_fault": "missing_tips",
+  "photo_tier": "alarm",
+  "photo_alarm_s": 10.859,
+  "photo_action": "pause",
+  "notes": [
+   "robot lag +3.4 s (from the flashes)",
+   "iphone lag -0.0 s (from the flashes)"
+  ]
+ }
+]
